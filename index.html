@@ -879,8 +879,9 @@
     .mac-dock {
       display: flex;
       align-items: flex-end;
-      gap: 8px;
-      padding: 9px 14px 10px;
+      gap: 10px;
+      height: 68px;
+      padding: 9px 16px 10px;
       border-radius: 26px;
       background: rgba(22, 30, 50, 0.48);
       border: 1px solid rgba(255, 255, 255, 0.28);
@@ -890,6 +891,7 @@
         0 24px 54px -10px rgba(0, 0, 0, 0.72),
         inset 0 1px 0 rgba(255, 255, 255, 0.45),
         inset 0 -1px 0 rgba(255, 255, 255, 0.14);
+      overflow: visible;
     }
 
     .dock-item {
@@ -900,12 +902,26 @@
       display: grid;
       place-items: center;
       cursor: pointer;
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      box-shadow: 0 10px 20px -8px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      box-shadow: 0 10px 22px -8px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.6);
       transform-origin: bottom center;
-      transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), margin 0.16s ease;
-      will-change: transform;
+      transition: width 0.14s cubic-bezier(0.22, 1, 0.36, 1),
+                  height 0.14s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-radius 0.14s cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 0.14s cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 0.18s ease;
+      will-change: width, height, transform;
       flex-shrink: 0;
+    }
+
+    .dock-item svg {
+      width: 54%;
+      height: 54%;
+      pointer-events: none;
+    }
+
+    .dock-item:hover {
+      box-shadow: 0 18px 34px -8px rgba(0, 0, 0, 0.78), 0 0 20px rgba(255, 255, 255, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.78);
     }
 
     .dock-item.bouncing {
@@ -1587,31 +1603,52 @@
       });
     });
 
-    /* 3. AUTHENTIC MACOS DOCK FISH-EYE MAGNIFICATION + BOUNCE */
+    /* 3. AUTHENTIC MACOS DOCK COSINE-WAVE ZOOM MAGNIFICATION + BOUNCE */
     const dock = document.getElementById('macDock');
     const dockItems = dock ? Array.from(dock.querySelectorAll('.dock-item')) : [];
 
-    if (dock && !coarsePointerMQ.matches && !reducedMotionMQ.matches) {
-      dock.addEventListener('pointermove', (e) => {
+    if (dock && !reducedMotionMQ.matches) {
+      const BASE_SIZE = window.innerWidth <= 680 ? 42 : 50;
+      const MAX_EXTRA = window.innerWidth <= 680 ? 22 : 36; // zooms 50px -> 86px like real macOS
+      const RADIUS = 155;
+
+      function applyDockZoom(clientX) {
         dockItems.forEach((item) => {
           const rect = item.getBoundingClientRect();
           const centerX = rect.left + rect.width / 2;
-          const dist = Math.abs(e.clientX - centerX);
-          const maxDist = 135;
-          const factor = Math.max(0, 1 - dist / maxDist);
-          const scale = 1 + factor * factor * 0.48;
-          const lift = factor * factor * 12;
-          item.style.transform = `translateY(-${lift.toFixed(1)}px) scale(${scale.toFixed(3)})`;
-          item.style.margin = `0 ${(factor * 6).toFixed(1)}px`;
+          const dist = Math.abs(clientX - centerX);
+          if (dist < RADIUS) {
+            // Smooth macOS cosine bell curve
+            const wave = Math.cos((dist / RADIUS) * (Math.PI / 2));
+            const smooth = wave * wave;
+            const size = BASE_SIZE + MAX_EXTRA * smooth;
+            const radius = 14 + 8 * smooth;
+            const lift = 14 * smooth;
+            item.style.width = `${size.toFixed(1)}px`;
+            item.style.height = `${size.toFixed(1)}px`;
+            item.style.borderRadius = `${radius.toFixed(1)}px`;
+            item.style.transform = `translateY(-${lift.toFixed(1)}px)`;
+          } else {
+            item.style.width = '';
+            item.style.height = '';
+            item.style.borderRadius = '';
+            item.style.transform = '';
+          }
         });
-      }, { passive: true });
+      }
 
-      dock.addEventListener('pointerleave', () => {
+      function resetDockZoom() {
         dockItems.forEach((item) => {
+          item.style.width = '';
+          item.style.height = '';
+          item.style.borderRadius = '';
           item.style.transform = '';
-          item.style.margin = '';
         });
-      });
+      }
+
+      dock.addEventListener('pointermove', (e) => applyDockZoom(e.clientX), { passive: true });
+      dock.addEventListener('pointerenter', (e) => applyDockZoom(e.clientX), { passive: true });
+      dock.addEventListener('pointerleave', resetDockZoom);
     }
 
     dockItems.forEach((item) => {
