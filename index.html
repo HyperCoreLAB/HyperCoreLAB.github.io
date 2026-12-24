@@ -3,63 +3,58 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>HyperCoreLAB — Safe Software, Custom ROMs, Security &amp; Systems Engineering</title>
+  <title>HyperCoreLAB — macOS 27 Liquid Glass Portfolio</title>
   <meta name="description" content="HyperCoreLAB — Independent software developer building safe software, Android custom ROMs, web apps, Chrome extensions, and testing new technologies across 66+ operating systems every single day." />
-  <meta property="og:title" content="HyperCoreLAB — Software Developer &amp; Systems Engineer" />
-  <meta property="og:description" content="Safe software, Android Custom ROMs, Chrome Extensions, Web &amp; Apps, Cybersecurity, 66+ Operating Systems, and Next-Gen Programming Languages." />
-  <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
 
   <style>
     /* ==========================================================================
-       HYPERCORELAB — ARCHITECTURAL LAYERED GLASS DESIGN SYSTEM
-       No generic templates. Multi-depth optical glass plates, specular rim
-       highlights, tactile rounded geometry, and live refractive light physics.
+       MACOS 27 LIQUID GLASS DESIGN SYSTEM — HYPERCORELAB
+       100% macOS Desktop Architecture: Menu Bar, Traffic-Light Liquid Glass
+       Windows, Unique Optical Wallpaper, Animated Fish-Eye Magnification Dock.
        ========================================================================== */
     :root {
-      --bg-base: #06090F;
-      --bg-surface: #0B101B;
-      --glass-l1: rgba(16, 23, 38, 0.46);
-      --glass-l2: rgba(24, 34, 54, 0.56);
-      --glass-l3: rgba(34, 48, 76, 0.64);
-      --glass-border: rgba(255, 255, 255, 0.11);
-      --glass-border-strong: rgba(255, 255, 255, 0.22);
-      --glass-specular: rgba(255, 255, 255, 0.28);
+      --sf-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", system-ui, sans-serif;
+      --sf-text: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", system-ui, sans-serif;
+      --sf-mono: "SF Mono", "JetBrains Mono", ui-monospace, monospace;
 
-      --text-primary: #F4F7FB;
-      --text-secondary: #A7B5CC;
-      --text-muted: #76859E;
+      --lg-surface: rgba(20, 28, 46, 0.44);
+      --lg-surface-hover: rgba(28, 39, 64, 0.54);
+      --lg-surface-inner: rgba(255, 255, 255, 0.075);
+      --lg-surface-inner-strong: rgba(255, 255, 255, 0.12);
+      --lg-border: rgba(255, 255, 255, 0.22);
+      --lg-border-soft: rgba(255, 255, 255, 0.13);
+      --lg-specular-top: rgba(255, 255, 255, 0.44);
 
-      /* Refined Studio Chromatic Palette */
-      --emerald: #10B981;
-      --sapphire: #3B82F6;
-      --amber: #F59E0B;
-      --coral: #F43F5E;
-      --cyan: #06B6D4;
-      --indigo: #6366F1;
+      --text-primary: #F8FAFC;
+      --text-secondary: rgba(235, 242, 255, 0.78);
+      --text-muted: rgba(203, 213, 225, 0.62);
 
-      --radius-xl: 34px;
-      --radius-lg: 26px;
-      --radius-md: 20px;
-      --radius-sm: 14px;
+      --mac-red: #FF5F57;
+      --mac-yellow: #FEBC2E;
+      --mac-green: #28C840;
+      --mac-blue: #0A84FF;
+      --mac-teal: #5AC8FA;
+      --mac-emerald: #30D158;
+      --mac-amber: #FFD60A;
+      --mac-pink: #FF375F;
+      --tg-blue: #2AABEE;
+      --tg-blue-deep: #229ED9;
+
+      --radius-window: 28px;
+      --radius-card: 22px;
       --radius-pill: 999px;
 
-      --shadow-glass:
-        0 24px 60px -18px rgba(0, 0, 0, 0.72),
-        0 8px 24px -10px rgba(0, 0, 0, 0.55),
-        inset 0 1px 0 rgba(255, 255, 255, 0.18),
-        inset 0 -1px 0 rgba(255, 255, 255, 0.04);
+      --shadow-window:
+        0 32px 74px -18px rgba(0, 0, 0, 0.68),
+        0 10px 28px -10px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 var(--lg-specular-top),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.09);
 
-      --shadow-glass-hover:
-        0 34px 80px -18px rgba(0, 0, 0, 0.84),
-        0 12px 32px -10px rgba(16, 185, 129, 0.14),
-        inset 0 1px 0 rgba(255, 255, 255, 0.28),
-        inset 0 -1px 0 rgba(255, 255, 255, 0.08);
-
-      --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
-      --max-w: 1260px;
+      --ease-mac: cubic-bezier(0.22, 1, 0.36, 1);
+      --max-w: 1220px;
     }
 
     *, *::before, *::after {
@@ -70,956 +65,595 @@
 
     html {
       scroll-behavior: smooth;
-      background: var(--bg-base);
+      background: #060A14;
       color: var(--text-primary);
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: var(--sf-text);
       -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
 
     body {
-      background: var(--bg-base);
-      color: var(--text-primary);
-      overflow-x: hidden;
-      line-height: 1.68;
       min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.62;
+      padding-top: 46px;
+      padding-bottom: 132px; /* room for macOS Liquid Glass Dock */
     }
 
-    /* Live Refractive Canvas Background + Architectural Micro-Grid */
-    #optical-canvas {
+    a { color: inherit; text-decoration: none; }
+
+    h1, h2, h3, h4 {
+      font-family: var(--sf-display);
+      letter-spacing: -0.025em;
+      line-height: 1.12;
+    }
+
+    .font-mono { font-family: var(--sf-mono); }
+
+    /* ==========================================================================
+       UNIQUE MACOS 27 LIQUID GLASS WALLPAPER BACKDROP
+       ========================================================================== */
+    .mac-wallpaper {
       position: fixed;
       inset: 0;
-      width: 100%;
-      height: 100%;
       z-index: -3;
-      pointer-events: none;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(10, 132, 255, 0.22), transparent 52%),
+        radial-gradient(circle at 82% 28%, rgba(48, 209, 88, 0.16), transparent 50%),
+        url('assets/macos27-liquid-wallpaper.jpg') center center / cover no-repeat;
+      transform: scale(1.03);
+      will-change: transform;
+      animation: wallpaperBreathe 28s ease-in-out infinite alternate;
     }
 
-    .studio-grid {
+    @keyframes wallpaperBreathe {
+      0% { transform: scale(1.02) translate3d(0, 0, 0); }
+      100% { transform: scale(1.06) translate3d(-1%, -0.8%, 0); }
+    }
+
+    .mac-wallpaper-scrim {
       position: fixed;
       inset: 0;
       z-index: -2;
       pointer-events: none;
-      background-image:
-        radial-gradient(rgba(255, 255, 255, 0.075) 1px, transparent 1px),
-        linear-gradient(to bottom, rgba(6, 9, 15, 0.15) 0%, rgba(6, 9, 15, 0.72) 100%);
-      background-size: 32px 32px, 100% 100%;
-      mask-image: radial-gradient(circle at 50% 25%, black 35%, transparent 92%);
-      -webkit-mask-image: radial-gradient(circle at 50% 25%, black 35%, transparent 92%);
-    }
-
-    /* Scroll Specular Progress Bar */
-    .scroll-rail {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 3px;
-      z-index: 300;
-      background: rgba(255, 255, 255, 0.04);
-    }
-
-    .scroll-rail-fill {
-      height: 100%;
-      width: 0%;
-      background: linear-gradient(90deg, var(--emerald), var(--cyan), var(--sapphire), var(--amber), var(--coral));
-      background-size: 260% 100%;
-      animation: chromaticFlow 7s linear infinite;
-      box-shadow: 0 0 14px rgba(16, 185, 129, 0.55);
-      transition: width 0.08s linear;
-    }
-
-    @keyframes chromaticFlow {
-      0% { background-position: 0% 50%; }
-      100% { background-position: 260% 50%; }
-    }
-
-    /* Typography Helpers */
-    h1, h2, h3, h4, .font-display {
-      font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
-      letter-spacing: -0.025em;
-      line-height: 1.14;
-    }
-
-    .font-mono {
-      font-family: 'JetBrains Mono', monospace;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
+      background:
+        linear-gradient(180deg, rgba(6, 10, 20, 0.48) 0%, rgba(6, 10, 20, 0.22) 22%, rgba(6, 10, 20, 0.38) 80%, rgba(5, 8, 16, 0.65) 100%);
     }
 
     /* ==========================================================================
-       MULTI-LAYER PHYSICAL GLASS COMPONENT SYSTEM
+       TOP MACOS 27 LIQUID GLASS MENU BAR
        ========================================================================== */
-    .glass-stack {
+    .mac-menubar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 34px;
+      z-index: 400;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 16px;
+      background: rgba(14, 20, 36, 0.48);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(22px) saturate(180%);
+      -webkit-backdrop-filter: blur(22px) saturate(180%);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+      font-size: 0.81rem;
+      user-select: none;
+    }
+
+    .menubar-left,
+    .menubar-right {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .menu-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 8px;
+      color: rgba(248, 250, 252, 0.92);
+      font-weight: 500;
+      transition: background 0.18s ease;
+      cursor: pointer;
+      border: none;
+      background: transparent;
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    .menu-item:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .menu-brand {
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .menubar-tg-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 10px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(135deg, rgba(42, 171, 238, 0.35), rgba(34, 158, 217, 0.25));
+      border: 1px solid rgba(42, 171, 238, 0.55);
+      color: #E0F2FE;
+      font-weight: 600;
+      font-size: 0.76rem;
+      transition: transform 0.2s var(--ease-mac), background 0.2s ease;
+    }
+
+    .menubar-tg-pill:hover {
+      background: linear-gradient(135deg, rgba(42, 171, 238, 0.58), rgba(34, 158, 217, 0.45));
+      transform: translateY(-0.5px);
+    }
+
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 3px 8px;
+      border-radius: 7px;
+      color: rgba(248, 250, 252, 0.9);
+      font-size: 0.78rem;
+      font-weight: 500;
+    }
+
+    .mac-clock {
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      padding: 3px 8px;
+    }
+
+    /* ==========================================================================
+       MAIN DESKTOP WORKSPACE & MACOS LIQUID GLASS WINDOWS
+       ========================================================================== */
+    main {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 18px 20px 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 34px;
+    }
+
+    .mac-window {
       position: relative;
-      border-radius: var(--radius-xl);
-      background: var(--glass-l1);
-      border: 1px solid var(--glass-border);
-      backdrop-filter: blur(26px) saturate(175%);
-      -webkit-backdrop-filter: blur(26px) saturate(175%);
-      box-shadow: var(--shadow-glass);
-      transition: transform 0.45s var(--ease-spring), border-color 0.35s ease, box-shadow 0.45s var(--ease-spring);
+      border-radius: var(--radius-window);
+      background: var(--lg-surface);
+      border: 1px solid var(--lg-border);
+      backdrop-filter: blur(18px) saturate(165%);
+      -webkit-backdrop-filter: blur(18px) saturate(165%);
+      box-shadow: var(--shadow-window);
       overflow: hidden;
-      transform-style: preserve-3d;
+      scroll-margin-top: 52px;
+      transition: transform 0.35s var(--ease-mac), border-color 0.25s ease, box-shadow 0.35s ease;
     }
 
-    /* Physical back-plate glass layer rim */
-    .glass-stack::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      padding: 1px;
-      background: linear-gradient(
-        135deg,
-        rgba(255, 255, 255, 0.28) 0%,
-        rgba(255, 255, 255, 0.05) 38%,
-        rgba(16, 185, 129, 0.16) 72%,
-        rgba(59, 130, 246, 0.24) 100%
-      );
-      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-      -webkit-mask-composite: xor;
-      mask-composite: exclude;
-      pointer-events: none;
-      opacity: 0.72;
-      transition: opacity 0.35s ease;
-    }
-
-    /* Pointer-tracked specular glass reflection */
-    .glass-stack::after {
+    .mac-window::after {
       content: "";
       position: absolute;
       inset: 0;
       border-radius: inherit;
       background: radial-gradient(
-        480px circle at var(--mx, 50%) var(--my, 20%),
-        rgba(255, 255, 255, 0.11),
-        rgba(16, 185, 129, 0.04) 36%,
+        520px circle at var(--mx, 50%) var(--my, 15%),
+        rgba(255, 255, 255, 0.12),
+        rgba(90, 200, 250, 0.04) 38%,
         transparent 68%
       );
       opacity: 0;
-      transition: opacity 0.35s ease;
+      transition: opacity 0.3s ease;
       pointer-events: none;
     }
 
-    .glass-stack:hover {
-      border-color: var(--glass-border-strong);
-      box-shadow: var(--shadow-glass-hover);
-      transform: translateY(-4px);
-    }
-
-    .glass-stack:hover::before {
+    .mac-window:hover::after {
       opacity: 1;
     }
 
-    .glass-stack:hover::after {
-      opacity: 1;
+    .mac-window.minimized .mac-window-body {
+      display: none;
     }
 
-    /* Elevated Inner Glass Layer (Glass on Glass) */
-    .glass-layer-2 {
-      background: var(--glass-l2);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: var(--radius-lg);
-      backdrop-filter: blur(18px) saturate(160%);
-      -webkit-backdrop-filter: blur(18px) saturate(160%);
-      box-shadow:
-        0 14px 32px -12px rgba(0, 0, 0, 0.55),
-        inset 0 1px 0 rgba(255, 255, 255, 0.16);
-      transition: transform 0.35s var(--ease-spring), border-color 0.3s ease, background 0.3s ease;
-    }
-
-    .glass-layer-2:hover {
-      border-color: rgba(255, 255, 255, 0.24);
-      background: rgba(30, 44, 70, 0.64);
-    }
-
-    .glass-layer-3 {
-      background: var(--glass-l3);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      border-radius: var(--radius-md);
-      box-shadow:
-        0 8px 20px -8px rgba(0, 0, 0, 0.45),
-        inset 0 1px 0 rgba(255, 255, 255, 0.22);
-    }
-
-    /* Stacked Depth Card Wrapper (Visible physical backplate offset) */
-    .layered-plate-wrap {
-      position: relative;
-      z-index: 1;
-    }
-
-    .layered-plate-wrap .plate-back {
-      position: absolute;
-      inset: 10px -8px -12px 12px;
-      border-radius: var(--radius-xl);
-      background: linear-gradient(135deg, rgba(16, 185, 129, 0.13), rgba(59, 130, 246, 0.11), rgba(245, 158, 11, 0.08));
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      z-index: -1;
-      transition: transform 0.5s var(--ease-spring);
-      pointer-events: none;
-    }
-
-    .layered-plate-wrap:hover .plate-back {
-      transform: translate(6px, 6px) rotate(0.4deg);
-    }
-
-    /* ==========================================================================
-       FLOATING GLASS NAVIGATION DOCK
-       ========================================================================== */
-    .nav-shell {
-      position: sticky;
-      top: 16px;
-      z-index: 200;
-      max-width: var(--max-w);
-      margin: 16px auto 0;
-      padding: 0 20px;
-    }
-
-    .nav-bar {
+    .mac-titlebar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      padding: 10px 14px 10px 18px;
-      border-radius: var(--radius-pill);
-      background: rgba(11, 16, 27, 0.68);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      backdrop-filter: blur(26px) saturate(190%);
-      -webkit-backdrop-filter: blur(26px) saturate(190%);
-      box-shadow:
-        0 18px 44px -14px rgba(0, 0, 0, 0.7),
-        inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      gap: 12px;
+      padding: 12px 18px;
+      background: linear-gradient(180deg, rgba(255, 255, 255, 0.13) 0%, rgba(255, 255, 255, 0.03) 100%);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      user-select: none;
     }
 
-    .brand-mark {
+    .traffic-lights {
       display: flex;
       align-items: center;
-      gap: 12px;
-      font-family: 'Outfit', sans-serif;
-      font-weight: 700;
-      font-size: 1.05rem;
-      letter-spacing: -0.01em;
+      gap: 8px;
     }
 
-    .brand-gem {
-      width: 34px;
-      height: 34px;
-      border-radius: 12px;
-      background: linear-gradient(135deg, rgba(16, 185, 129, 0.28), rgba(59, 130, 246, 0.34));
-      border: 1px solid rgba(255, 255, 255, 0.26);
+    .tl-btn {
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      border: 0.5px solid rgba(0, 0, 0, 0.25);
       display: grid;
       place-items: center;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 6px 16px rgba(16, 185, 129, 0.25);
-      position: relative;
-      overflow: hidden;
+      font-size: 9px;
+      line-height: 1;
+      font-weight: 800;
+      color: transparent;
+      cursor: pointer;
+      transition: transform 0.16s ease, color 0.16s ease;
     }
 
-    .brand-gem::after {
-      content: "";
-      position: absolute;
-      width: 14px;
-      height: 14px;
-      border-radius: 4px;
-      background: linear-gradient(135deg, var(--emerald), var(--cyan));
-      transform: rotate(45deg);
-      box-shadow: 0 0 12px rgba(16, 185, 129, 0.65);
+    .traffic-lights:hover .tl-btn {
+      color: rgba(0, 0, 0, 0.65);
     }
 
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-      flex-wrap: wrap;
-    }
+    .tl-btn:hover { transform: scale(1.1); }
+    .tl-red { background: var(--mac-red); }
+    .tl-yellow { background: var(--mac-yellow); }
+    .tl-green { background: var(--mac-green); }
 
-    .nav-links a {
-      padding: 8px 14px;
-      border-radius: var(--radius-pill);
-      font-size: 0.87rem;
-      font-weight: 500;
-      color: var(--text-secondary);
-      transition: all 0.25s ease;
-    }
-
-    .nav-links a:hover,
-    .nav-links a.active {
-      color: var(--text-primary);
-      background: rgba(255, 255, 255, 0.1);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
-    }
-
-    .nav-cta {
+    .window-title-pill {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      padding: 9px 18px;
+      padding: 4px 14px;
       border-radius: var(--radius-pill);
-      background: linear-gradient(135deg, rgba(16, 185, 129, 0.22), rgba(59, 130, 246, 0.22));
-      border: 1px solid rgba(16, 185, 129, 0.42);
-      color: #ECFDF5;
-      font-size: 0.86rem;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      font-size: 0.8rem;
       font-weight: 600;
-      transition: all 0.3s var(--ease-spring);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      color: rgba(248, 250, 252, 0.92);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
     }
 
-    .nav-cta:hover {
-      transform: translateY(-1px) scale(1.02);
-      border-color: rgba(16, 185, 129, 0.78);
-      box-shadow: 0 10px 26px -8px rgba(16, 185, 129, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.4);
+    .window-meta {
+      font-family: var(--sf-mono);
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+
+    .mac-window-body {
+      padding: 28px 30px 32px;
+    }
+
+    /* Nested Liquid Glass Cards (Glass on Glass) */
+    .lg-card {
+      background: var(--lg-surface-inner);
+      border: 1px solid var(--lg-border-soft);
+      border-radius: var(--radius-card);
+      box-shadow:
+        0 14px 32px -16px rgba(0, 0, 0, 0.55),
+        inset 0 1px 0 rgba(255, 255, 255, 0.26),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.05);
+      transition: transform 0.28s var(--ease-mac), background 0.25s ease, border-color 0.25s ease;
+    }
+
+    .lg-card:hover {
+      background: var(--lg-surface-inner-strong);
+      border-color: rgba(255, 255, 255, 0.28);
+      transform: translateY(-2px);
+    }
+
+    .section-reveal {
+      content-visibility: auto;
+      contain-intrinsic-size: 1px 520px;
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s var(--ease-mac), transform 0.55s var(--ease-mac);
+    }
+
+    .section-reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ==========================================================================
+       HERO MACOS WINDOW
+       ========================================================================== */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 26px;
+      align-items: center;
+    }
+
+    .mac-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+
+    .mac-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 13px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
     }
 
     .live-dot {
       width: 8px;
       height: 8px;
       border-radius: 50%;
-      background: var(--emerald);
-      box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7);
-      animation: pulseRing 2.2s infinite;
-    }
-
-    @keyframes pulseRing {
-      0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.65); }
-      70% { box-shadow: 0 0 0 9px rgba(16, 185, 129, 0); }
-      100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
-    }
-
-    /* ==========================================================================
-       MAIN CONTAINER & SECTIONS
-       ========================================================================== */
-    main {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 28px 20px 100px;
-    }
-
-    section {
-      margin-top: 86px;
-      scroll-margin-top: 96px;
-    }
-
-    .section-head {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      margin-bottom: 32px;
-      max-width: 780px;
-    }
-
-    .eyebrow-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      width: fit-content;
-      padding: 6px 14px;
-      border-radius: var(--radius-pill);
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      backdrop-filter: blur(12px);
-      font-size: 0.78rem;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--emerald);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16);
-    }
-
-    .section-head h2 {
-      font-size: clamp(1.9rem, 3.6vw, 2.85rem);
-      font-weight: 800;
-      color: var(--text-primary);
-    }
-
-    .section-head p {
-      font-size: 1.03rem;
-      color: var(--text-secondary);
-      line-height: 1.72;
-    }
-
-    /* ==========================================================================
-       HERO SECTION — LAYERED GLASS STUDIO SHOWCASE
-       ========================================================================== */
-    .hero-section {
-      margin-top: 26px;
-      display: grid;
-      grid-template-columns: 1.16fr 0.84fr;
-      gap: 28px;
-      align-items: stretch;
-    }
-
-    .hero-main-card {
-      padding: 42px 38px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 28px;
-    }
-
-    .hero-status-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .status-capsule {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 7px 14px;
-      border-radius: var(--radius-pill);
-      background: rgba(16, 185, 129, 0.12);
-      border: 1px solid rgba(16, 185, 129, 0.34);
-      color: #A7F3D0;
-      font-size: 0.82rem;
-      font-weight: 600;
-    }
-
-    .status-capsule.blue {
-      background: rgba(59, 130, 246, 0.12);
-      border-color: rgba(59, 130, 246, 0.34);
-      color: #BFDBFE;
-    }
-
-    .status-capsule.amber {
-      background: rgba(245, 158, 11, 0.12);
-      border-color: rgba(245, 158, 11, 0.34);
-      color: #FDE68A;
+      background: var(--mac-emerald);
+      box-shadow: 0 0 10px rgba(48, 209, 88, 0.85);
     }
 
     .hero-title {
-      font-size: clamp(2.35rem, 4.6vw, 3.7rem);
+      font-size: clamp(2.15rem, 4.3vw, 3.35rem);
       font-weight: 800;
-      line-height: 1.08;
-      margin-top: 8px;
+      margin-bottom: 16px;
     }
 
-    .hero-title .accent-spectrum {
-      background: linear-gradient(100deg, #34D399 0%, #38BDF8 38%, #FBBF24 72%, #FB7185 100%);
-      background-size: 200% auto;
+    .liquid-text {
+      background: linear-gradient(100deg, #FFFFFF 0%, #7DD3FC 35%, #6EE7B7 68%, #FDE68A 100%);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
-      animation: textShimmer 8s ease-in-out infinite alternate;
     }
 
-    @keyframes textShimmer {
-      0% { background-position: 0% 50%; }
-      100% { background-position: 100% 50%; }
-    }
-
-    .hero-lead {
-      font-size: 1.07rem;
+    .hero-copy {
+      font-size: 1.02rem;
       color: var(--text-secondary);
-      max-width: 60ch;
-      line-height: 1.76;
+      line-height: 1.72;
+      margin-bottom: 20px;
     }
 
-    .hero-lead strong {
-      color: var(--text-primary);
-      font-weight: 600;
-    }
-
-    /* Inner Nested Glass Capabilities Strip */
-    .hero-craft-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .craft-pill {
-      padding: 9px 15px;
-      border-radius: var(--radius-pill);
-      background: rgba(255, 255, 255, 0.055);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      font-size: 0.85rem;
-      font-weight: 600;
-      color: var(--text-primary);
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      transition: transform 0.25s var(--ease-spring), border-color 0.25s ease, background 0.25s ease;
-    }
-
-    .craft-pill:hover {
-      transform: translateY(-2px);
-      background: rgba(255, 255, 255, 0.11);
-      border-color: rgba(255, 255, 255, 0.26);
-    }
-
-    .craft-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-    }
+    .hero-copy strong { color: #FFFFFF; font-weight: 600; }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 4px;
+      gap: 11px;
+      margin-top: 10px;
     }
 
-    .btn-glass-primary {
+    .btn-mac-primary {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      padding: 14px 24px;
+      gap: 9px;
+      padding: 12px 20px;
       border-radius: var(--radius-pill);
-      background: linear-gradient(135deg, #10B981, #0EA5E9);
-      color: #03110C;
-      font-weight: 700;
-      font-size: 0.94rem;
-      border: 1px solid rgba(255, 255, 255, 0.35);
-      box-shadow: 0 14px 32px -10px rgba(16, 185, 129, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.55);
-      transition: transform 0.3s var(--ease-spring), box-shadow 0.3s ease;
-      cursor: pointer;
-    }
-
-    .btn-glass-primary:hover {
-      transform: translateY(-2px) scale(1.015);
-      box-shadow: 0 20px 42px -10px rgba(14, 165, 233, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.7);
-    }
-
-    .btn-glass-secondary {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 14px 22px;
-      border-radius: var(--radius-pill);
-      background: rgba(255, 255, 255, 0.07);
-      color: var(--text-primary);
+      background: linear-gradient(180deg, rgba(10, 132, 255, 0.92), rgba(0, 113, 227, 0.96));
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      color: #FFFFFF;
       font-weight: 600;
-      font-size: 0.94rem;
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      backdrop-filter: blur(14px);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
-      transition: all 0.3s var(--ease-spring);
-      cursor: pointer;
+      font-size: 0.9rem;
+      box-shadow: 0 12px 28px -10px rgba(10, 132, 255, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      transition: transform 0.22s var(--ease-mac), box-shadow 0.22s ease;
     }
 
-    .btn-glass-secondary:hover {
+    .btn-mac-primary:hover {
       transform: translateY(-2px);
-      background: rgba(255, 255, 255, 0.13);
-      border-color: rgba(255, 255, 255, 0.3);
+      box-shadow: 0 18px 34px -10px rgba(10, 132, 255, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.6);
     }
 
-    /* Hero Right Column: Layered Glass Visual & Live Telemetry Stack */
-    .hero-visual-stack {
-      padding: 22px;
+    .btn-mac-telegram {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 12px 20px;
+      border-radius: var(--radius-pill);
+      background: linear-gradient(180deg, #37B7F4, #229ED9);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 0.9rem;
+      box-shadow: 0 12px 28px -10px rgba(42, 171, 238, 0.75), inset 0 1px 0 rgba(255, 255, 255, 0.5);
+      transition: transform 0.22s var(--ease-mac), box-shadow 0.22s ease;
+    }
+
+    .btn-mac-telegram:hover {
+      transform: translateY(-2px) scale(1.015);
+      box-shadow: 0 18px 36px -10px rgba(42, 171, 238, 0.9), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+    }
+
+    .btn-mac-glass {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.11);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #FFFFFF;
+      font-weight: 600;
+      font-size: 0.9rem;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3);
+      transition: transform 0.22s var(--ease-mac), background 0.22s ease;
+    }
+
+    .btn-mac-glass:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.19);
+    }
+
+    .hero-visual-col {
       display: flex;
       flex-direction: column;
-      gap: 18px;
-      justify-content: space-between;
+      gap: 14px;
     }
 
-    .hero-art-frame {
-      position: relative;
-      border-radius: var(--radius-lg);
+    .media-frame {
+      border-radius: 22px;
       overflow: hidden;
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      background: #090E18;
-      aspect-ratio: 16 / 10;
-      box-shadow: 0 20px 44px -16px rgba(0, 0, 0, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      box-shadow: 0 20px 42px -16px rgba(0, 0, 0, 0.7);
+      background: #080C15;
     }
 
-    .hero-art-frame img {
+    .media-frame img {
       width: 100%;
-      height: 100%;
+      height: auto;
+      display: block;
       object-fit: cover;
-      display: block;
-      transition: transform 0.8s var(--ease-spring);
     }
 
-    .hero-art-frame:hover img {
-      transform: scale(1.045);
-    }
-
-    .hero-art-caption {
-      position: absolute;
-      left: 14px;
-      right: 14px;
-      bottom: 14px;
-      padding: 12px 16px;
-      border-radius: 18px;
-      background: rgba(8, 12, 22, 0.72);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      backdrop-filter: blur(18px);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .hero-art-caption strong {
-      font-size: 0.9rem;
-      display: block;
-    }
-
-    .hero-art-caption span {
-      font-size: 0.76rem;
-      color: var(--text-secondary);
-    }
-
-    .metric-grid-2x2 {
+    .stat-grid-4 {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 12px;
+      gap: 11px;
     }
 
-    .metric-glass-box {
-      padding: 16px 18px;
-      border-radius: 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
+    .stat-tile {
+      padding: 14px 16px;
     }
 
-    .metric-val {
-      font-family: 'Outfit', sans-serif;
-      font-size: 1.65rem;
+    .stat-tile strong {
+      display: block;
+      font-size: 1.5rem;
       font-weight: 800;
       line-height: 1.1;
     }
 
-    .metric-label {
-      font-size: 0.8rem;
+    .stat-tile span {
+      font-size: 0.78rem;
       color: var(--text-secondary);
-      font-weight: 500;
     }
 
     /* ==========================================================================
-       HUMANIZED STORY & DAILY LAB SECTION
+       ABOUT & DAILY LAB + WHAT I BUILD GRIDS
        ========================================================================== */
-    .story-grid {
+    .split-2 {
       display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 24px;
-    }
-
-    .story-card {
-      padding: 36px;
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-
-    .story-card p {
-      color: var(--text-secondary);
-      font-size: 1.01rem;
-      line-height: 1.78;
-    }
-
-    .story-card p strong {
-      color: var(--text-primary);
-    }
-
-    .principles-row {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      margin-top: 8px;
-    }
-
-    .principle-tile {
-      padding: 18px;
-      border-radius: 22px;
-    }
-
-    .principle-tile h4 {
-      font-size: 0.96rem;
-      margin-bottom: 6px;
-      color: var(--text-primary);
-    }
-
-    .principle-tile p {
-      font-size: 0.84rem;
-      line-height: 1.55;
-      color: var(--text-secondary);
-    }
-
-    .daily-routine-card {
-      padding: 30px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .routine-step {
-      display: flex;
-      gap: 14px;
-      align-items: flex-start;
-      padding: 16px 18px;
-      border-radius: 22px;
-    }
-
-    .step-num {
-      width: 34px;
-      height: 34px;
-      flex-shrink: 0;
-      border-radius: 12px;
-      display: grid;
-      place-items: center;
-      font-family: 'JetBrains Mono', monospace;
-      font-weight: 700;
-      font-size: 0.84rem;
-      background: rgba(16, 185, 129, 0.16);
-      border: 1px solid rgba(16, 185, 129, 0.36);
-      color: #6EE7B7;
-    }
-
-    .routine-step:nth-child(3) .step-num {
-      background: rgba(59, 130, 246, 0.16);
-      border-color: rgba(59, 130, 246, 0.36);
-      color: #93C5FD;
-    }
-
-    .routine-step:nth-child(4) .step-num {
-      background: rgba(245, 158, 11, 0.16);
-      border-color: rgba(245, 158, 11, 0.36);
-      color: #FCD34D;
-    }
-
-    .routine-step:nth-child(5) .step-num {
-      background: rgba(244, 63, 94, 0.16);
-      border-color: rgba(244, 63, 94, 0.36);
-      color: #FDA4AF;
-    }
-
-    .routine-step h4 {
-      font-size: 0.98rem;
-      margin-bottom: 4px;
-    }
-
-    .routine-step p {
-      font-size: 0.86rem;
-      color: var(--text-secondary);
-      line-height: 1.55;
-    }
-
-    /* ==========================================================================
-       WHAT I BUILD — 5 CORE ENGINEERING PILLARS
-       ========================================================================== */
-    .pillars-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: 1.12fr 0.88fr;
       gap: 20px;
     }
 
-    .pillar-card {
-      padding: 28px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .pillar-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 16px;
+    .grid-3 {
       display: grid;
-      place-items: center;
-      font-size: 1.35rem;
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
     }
 
-    .pillar-card h3 {
-      font-size: 1.24rem;
-      font-weight: 700;
-    }
-
-    .pillar-card p {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-      line-height: 1.66;
-    }
-
-    .tag-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: auto;
-      padding-top: 6px;
-    }
-
-    .mini-tag {
-      padding: 5px 11px;
-      border-radius: var(--radius-pill);
-      font-size: 0.75rem;
-      font-weight: 600;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.11);
-      color: var(--text-secondary);
-    }
-
-    /* ==========================================================================
-       CYBERSECURITY AWARDS & TRUST SECTION
-       ========================================================================== */
-    .security-layout {
-      display: grid;
-      grid-template-columns: 0.78fr 1.22fr;
-      gap: 24px;
-      align-items: start;
-    }
-
-    .security-emblem-card {
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-
-    .emblem-frame {
-      border-radius: var(--radius-lg);
-      overflow: hidden;
-      border: 1px solid rgba(16, 185, 129, 0.28);
-      background: #080C14;
-      aspect-ratio: 1 / 1;
-      position: relative;
-      box-shadow: 0 24px 50px -18px rgba(16, 185, 129, 0.25);
-    }
-
-    .emblem-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.7s var(--ease-spring);
-    }
-
-    .emblem-frame:hover img {
-      transform: scale(1.05);
-    }
-
-    .security-checklist {
-      padding: 18px 20px;
-      border-radius: 22px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .check-item {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 0.87rem;
-      color: var(--text-secondary);
-    }
-
-    .check-badge {
-      width: 22px;
-      height: 22px;
-      border-radius: 8px;
-      display: grid;
-      place-items: center;
-      background: rgba(16, 185, 129, 0.18);
-      border: 1px solid rgba(16, 185, 129, 0.42);
-      color: #6EE7B7;
-      font-size: 0.72rem;
-      font-weight: 800;
-      flex-shrink: 0;
-    }
-
-    .awards-grid {
+    .grid-2 {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
       gap: 16px;
     }
 
-    .award-card {
-      padding: 24px;
-      border-radius: 28px;
+    .pad-card {
+      padding: 22px;
       display: flex;
       flex-direction: column;
       gap: 10px;
-      position: relative;
     }
 
-    .award-top {
+    .pad-card h3 { font-size: 1.15rem; font-weight: 700; }
+    .pad-card p { font-size: 0.91rem; color: var(--text-secondary); line-height: 1.64; }
+
+    .step-row {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+      gap: 13px;
+      align-items: flex-start;
+      padding: 14px 16px;
     }
 
-    .award-medal {
-      padding: 6px 12px;
+    .step-badge {
+      width: 30px;
+      height: 30px;
+      border-radius: 10px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      font-family: var(--sf-mono);
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: rgba(10, 132, 255, 0.25);
+      border: 1px solid rgba(90, 200, 250, 0.45);
+      color: #E0F2FE;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: auto;
+      padding-top: 6px;
+    }
+
+    .mini-pill {
+      padding: 4px 10px;
       border-radius: var(--radius-pill);
-      font-size: 0.73rem;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      background: rgba(245, 158, 11, 0.14);
-      border: 1px solid rgba(245, 158, 11, 0.38);
-      color: #FDE68A;
-    }
-
-    .award-medal.emerald {
-      background: rgba(16, 185, 129, 0.14);
-      border-color: rgba(16, 185, 129, 0.38);
-      color: #A7F3D0;
-    }
-
-    .award-medal.blue {
-      background: rgba(59, 130, 246, 0.14);
-      border-color: rgba(59, 130, 246, 0.38);
-      color: #BFDBFE;
-    }
-
-    .award-medal.coral {
-      background: rgba(244, 63, 94, 0.14);
-      border-color: rgba(244, 63, 94, 0.38);
-      color: #FECDD3;
-    }
-
-    .award-year {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.76rem;
-      color: var(--text-muted);
-    }
-
-    .award-card h3 {
-      font-size: 1.08rem;
-      font-weight: 700;
-    }
-
-    .award-card p {
-      font-size: 0.87rem;
-      color: var(--text-secondary);
-      line-height: 1.6;
+      font-size: 0.74rem;
+      font-weight: 600;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: rgba(241, 245, 249, 0.88);
     }
 
     /* ==========================================================================
-       66+ OPERATING SYSTEMS ECOSYSTEM (WITH OFFICIAL LOGOS)
+       CYBERSECURITY AWARDS WINDOW
+       ========================================================================== */
+    .security-split {
+      display: grid;
+      grid-template-columns: 0.76fr 1.24fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .award-badge {
+      display: inline-block;
+      width: fit-content;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      background: rgba(255, 214, 10, 0.18);
+      border: 1px solid rgba(255, 214, 10, 0.45);
+      color: #FEF08A;
+    }
+
+    .award-badge.green {
+      background: rgba(48, 209, 88, 0.18);
+      border-color: rgba(48, 209, 88, 0.45);
+      color: #BBF7D0;
+    }
+
+    .award-badge.blue {
+      background: rgba(10, 132, 255, 0.22);
+      border-color: rgba(90, 200, 250, 0.48);
+      color: #BAE6FD;
+    }
+
+    /* ==========================================================================
+       66+ OPERATING SYSTEMS LAUNCHPAD WINDOW
        ========================================================================== */
     .os-ribbon-shell {
-      position: relative;
       overflow: hidden;
-      padding: 14px 0;
-      margin-bottom: 24px;
-      mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
-      -webkit-mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+      margin-bottom: 18px;
+      mask-image: linear-gradient(90deg, transparent, black 7%, black 93%, transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, black 7%, black 93%, transparent);
     }
 
     .os-ribbon-track {
       display: flex;
-      gap: 12px;
+      gap: 10px;
       width: max-content;
-      animation: ribbonScroll 42s linear infinite;
+      animation: ribbonGlide 44s linear infinite;
     }
 
-    .os-ribbon-shell:hover .os-ribbon-track {
-      animation-play-state: paused;
-    }
+    .os-ribbon-shell:hover .os-ribbon-track { animation-play-state: paused; }
 
-    @keyframes ribbonScroll {
+    @keyframes ribbonGlide {
       0% { transform: translateX(0); }
       100% { transform: translateX(-50%); }
     }
@@ -1027,1261 +661,849 @@
     .ribbon-chip {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      padding: 10px 16px;
-      border-radius: var(--radius-pill);
-      background: rgba(19, 28, 46, 0.65);
-      border: 1px solid rgba(255, 255, 255, 0.13);
-      backdrop-filter: blur(14px);
-      font-size: 0.85rem;
-      font-weight: 600;
-      white-space: nowrap;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.18);
-    }
-
-    .ribbon-chip img {
-      width: 18px;
-      height: 18px;
-      object-fit: contain;
-    }
-
-    .os-controls-bar {
-      padding: 18px 22px;
-      border-radius: 28px;
-      margin-bottom: 22px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-    }
-
-    .filter-pills {
-      display: flex;
-      flex-wrap: wrap;
       gap: 8px;
-    }
-
-    .filter-btn {
-      padding: 9px 16px;
+      padding: 8px 14px;
       border-radius: var(--radius-pill);
-      background: rgba(255, 255, 255, 0.055);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      color: var(--text-secondary);
-      font-family: inherit;
-      font-size: 0.84rem;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.25s var(--ease-spring);
-    }
-
-    .filter-btn:hover {
-      color: var(--text-primary);
-      background: rgba(255, 255, 255, 0.11);
-    }
-
-    .filter-btn.active {
-      background: linear-gradient(135deg, rgba(16, 185, 129, 0.26), rgba(59, 130, 246, 0.24));
-      border-color: rgba(16, 185, 129, 0.52);
-      color: #ECFDF5;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.25);
-    }
-
-    .os-search-wrap {
-      position: relative;
-      flex: 1;
-      min-width: 240px;
-      max-width: 340px;
-    }
-
-    .os-search-input {
-      width: 100%;
-      padding: 11px 16px 11px 40px;
-      border-radius: var(--radius-pill);
-      background: rgba(8, 12, 22, 0.72);
-      border: 1px solid rgba(255, 255, 255, 0.15);
-      color: var(--text-primary);
-      font-family: inherit;
-      font-size: 0.88rem;
-      outline: none;
-      transition: border-color 0.25s ease, box-shadow 0.25s ease;
-    }
-
-    .os-search-input:focus {
-      border-color: rgba(16, 185, 129, 0.65);
-      box-shadow: 0 0 0 4px rgba(16, 185, 129, 0.14);
-    }
-
-    .os-search-icon {
-      position: absolute;
-      left: 14px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--text-muted);
-      font-size: 0.92rem;
-      pointer-events: none;
-    }
-
-    .os-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(182px, 1fr));
-      gap: 13px;
-    }
-
-    .os-card {
-      padding: 15px 16px;
-      border-radius: 22px;
-      background: rgba(18, 26, 43, 0.58);
-      border: 1px solid rgba(255, 255, 255, 0.11);
-      backdrop-filter: blur(18px) saturate(160%);
-      -webkit-backdrop-filter: blur(18px) saturate(160%);
-      display: flex;
-      align-items: center;
-      gap: 13px;
-      transition: transform 0.32s var(--ease-spring), border-color 0.25s ease, background 0.25s ease, box-shadow 0.32s ease;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.14);
-    }
-
-    .os-card:hover {
-      transform: translateY(-4px) scale(1.015);
-      border-color: rgba(255, 255, 255, 0.28);
-      background: rgba(28, 41, 66, 0.72);
-      box-shadow: 0 18px 34px -14px rgba(0, 0, 0, 0.72), inset 0 1px 0 rgba(255, 255, 255, 0.26);
-    }
-
-    .os-logo-box {
-      width: 40px;
-      height: 40px;
-      border-radius: 14px;
-      flex-shrink: 0;
-      display: grid;
-      place-items: center;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      padding: 8px;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2);
-    }
-
-    .os-logo-box img {
-      width: 22px;
-      height: 22px;
-      object-fit: contain;
-      display: block;
-    }
-
-    .os-logo-fallback {
-      width: 24px;
-      height: 24px;
-      border-radius: 7px;
-      display: grid;
-      place-items: center;
-      font-family: 'Outfit', sans-serif;
-      font-weight: 800;
-      font-size: 0.72rem;
-      color: #fff;
-    }
-
-    .os-meta {
-      min-width: 0;
-    }
-
-    .os-name {
-      font-weight: 700;
-      font-size: 0.9rem;
-      color: var(--text-primary);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .os-cat {
-      font-size: 0.72rem;
-      color: var(--text-muted);
-      margin-top: 1px;
-    }
-
-    /* ==========================================================================
-       PROGRAMMING LANGUAGES STUDIO + TOP 10 MODERN / RECENT LANGUAGES
-       ========================================================================== */
-    .lang-hero-card {
-      padding: 26px;
-      margin-bottom: 24px;
-      display: grid;
-      grid-template-columns: 1.08fr 0.92fr;
-      gap: 26px;
-      align-items: center;
-    }
-
-    .lang-artwork-box {
-      border-radius: var(--radius-lg);
-      overflow: hidden;
+      background: rgba(255, 255, 255, 0.09);
       border: 1px solid rgba(255, 255, 255, 0.18);
-      background: #080C14;
-      aspect-ratio: 16 / 9;
-      box-shadow: 0 24px 54px -18px rgba(0, 0, 0, 0.8);
-    }
-
-    .lang-artwork-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.75s var(--ease-spring);
-    }
-
-    .lang-artwork-box:hover img {
-      transform: scale(1.04);
-    }
-
-    .lang-hero-copy {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-      padding: 6px 4px;
-    }
-
-    .lang-hero-copy h3 {
-      font-size: 1.65rem;
-      font-weight: 800;
-    }
-
-    .lang-hero-copy p {
-      font-size: 0.96rem;
-      color: var(--text-secondary);
-      line-height: 1.72;
-    }
-
-    .top10-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 16px;
-      margin-bottom: 28px;
-    }
-
-    .modern-lang-card {
-      padding: 22px 24px;
-      border-radius: 26px;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .modern-lang-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .modern-lang-title {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .lang-rank {
-      width: 32px;
-      height: 32px;
-      border-radius: 11px;
-      display: grid;
-      place-items: center;
-      font-family: 'JetBrains Mono', monospace;
-      font-weight: 700;
-      font-size: 0.8rem;
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      color: var(--text-primary);
-    }
-
-    .modern-lang-title h4 {
-      font-size: 1.15rem;
-      font-weight: 700;
-    }
-
-    .era-badge {
-      padding: 5px 11px;
-      border-radius: var(--radius-pill);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
+      font-size: 0.82rem;
       font-weight: 600;
-      background: rgba(59, 130, 246, 0.14);
-      border: 1px solid rgba(59, 130, 246, 0.34);
-      color: #BFDBFE;
+      white-space: nowrap;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24);
     }
 
-    .modern-lang-card p {
-      font-size: 0.89rem;
-      color: var(--text-secondary);
-      line-height: 1.62;
-    }
+    .ribbon-chip img { width: 17px; height: 17px; object-fit: contain; }
 
-    .all-langs-panel {
-      padding: 28px 30px;
-    }
-
-    .all-langs-panel h3 {
-      font-size: 1.25rem;
-      margin-bottom: 6px;
-    }
-
-    .all-langs-panel > p {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-      margin-bottom: 18px;
-    }
-
-    .lang-chips-cloud {
+    .os-toolbar {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .lang-chip {
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      padding: 10px 16px;
-      border-radius: var(--radius-pill);
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.13);
-      font-size: 0.86rem;
-      font-weight: 600;
-      color: var(--text-primary);
-      transition: all 0.25s var(--ease-spring);
-    }
-
-    .lang-chip:hover {
-      transform: translateY(-2px);
-      background: rgba(255, 255, 255, 0.12);
-      border-color: rgba(16, 185, 129, 0.45);
-    }
-
-    .lang-chip img {
-      width: 17px;
-      height: 17px;
-      object-fit: contain;
-    }
-
-    /* ==========================================================================
-       REAL GITHUB REPOSITORIES SHOWCASE
-       ========================================================================== */
-    .projects-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 20px;
-    }
-
-    .project-card {
-      padding: 28px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .project-top {
-      display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 12px;
+      padding: 12px 14px;
+      margin-bottom: 18px;
+      border-radius: 20px;
+      background: rgba(0, 0, 0, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.14);
     }
 
-    .repo-type {
-      padding: 5px 12px;
-      border-radius: var(--radius-pill);
-      font-size: 0.74rem;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      background: rgba(16, 185, 129, 0.13);
-      border: 1px solid rgba(16, 185, 129, 0.34);
-      color: #A7F3D0;
-    }
-
-    .repo-type.ext {
-      background: rgba(245, 158, 11, 0.13);
-      border-color: rgba(245, 158, 11, 0.34);
-      color: #FDE68A;
-    }
-
-    .repo-type.app {
-      background: rgba(59, 130, 246, 0.13);
-      border-color: rgba(59, 130, 246, 0.34);
-      color: #BFDBFE;
-    }
-
-    .repo-type.kernel {
-      background: rgba(244, 63, 94, 0.13);
-      border-color: rgba(244, 63, 94, 0.34);
-      color: #FECDD3;
-    }
-
-    .project-card h3 {
-      font-size: 1.24rem;
-      font-weight: 700;
-    }
-
-    .project-card p {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-      line-height: 1.65;
-    }
-
-    .project-link-row {
+    .segmented-control {
       display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-top: auto;
-      padding-top: 10px;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    .repo-open-link {
-      display: inline-flex;
-      align-items: center;
+      flex-wrap: wrap;
       gap: 6px;
-      font-size: 0.86rem;
-      font-weight: 700;
-      color: #6EE7B7;
-      transition: transform 0.25s ease;
     }
 
-    .repo-open-link:hover {
-      transform: translateX(3px);
-    }
-
-    /* ==========================================================================
-       COLLABORATION & TRUST FOOTER CARD
-       ========================================================================== */
-    .collab-card {
-      padding: 46px 40px;
-      display: grid;
-      grid-template-columns: 1.2fr 0.8fr;
-      gap: 32px;
-      align-items: center;
-    }
-
-    .collab-card h2 {
-      font-size: clamp(1.85rem, 3.2vw, 2.55rem);
-      margin-bottom: 14px;
-    }
-
-    .collab-card p {
-      color: var(--text-secondary);
-      font-size: 1.01rem;
-      line-height: 1.74;
-      margin-bottom: 24px;
-    }
-
-    .collab-panel {
-      padding: 26px;
-      border-radius: 26px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .contact-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 14px 16px;
-      border-radius: 18px;
-      background: rgba(8, 12, 22, 0.65);
-      border: 1px solid rgba(255, 255, 255, 0.11);
-      transition: border-color 0.25s ease, transform 0.25s ease;
-    }
-
-    .contact-row:hover {
-      border-color: rgba(16, 185, 129, 0.45);
-      transform: translateX(3px);
-    }
-
-    .contact-row small {
-      display: block;
-      font-size: 0.74rem;
-      color: var(--text-muted);
-    }
-
-    .contact-row strong {
-      font-size: 0.92rem;
-    }
-
-    .copy-btn {
-      padding: 7px 12px;
+    .seg-btn {
+      padding: 7px 14px;
       border-radius: var(--radius-pill);
-      background: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      color: var(--text-primary);
-      font-size: 0.76rem;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-secondary);
+      font-family: inherit;
+      font-size: 0.82rem;
       font-weight: 600;
       cursor: pointer;
       transition: all 0.2s ease;
     }
 
-    .copy-btn:hover {
-      background: rgba(16, 185, 129, 0.24);
-      border-color: rgba(16, 185, 129, 0.5);
+    .seg-btn:hover { color: #FFFFFF; background: rgba(255, 255, 255, 0.09); }
+
+    .seg-btn.active {
+      background: rgba(255, 255, 255, 0.2);
+      border-color: rgba(255, 255, 255, 0.34);
+      color: #FFFFFF;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
     }
 
-    footer {
-      max-width: var(--max-w);
-      margin: 0 auto;
-      padding: 24px 20px 56px;
+    .spotlight-input-wrap {
+      position: relative;
+      flex: 1;
+      min-width: 220px;
+      max-width: 330px;
+    }
+
+    .spotlight-input {
+      width: 100%;
+      padding: 9px 14px 9px 36px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 0.86rem;
+      outline: none;
+    }
+
+    .spotlight-input::placeholder { color: rgba(226, 232, 240, 0.62); }
+    .spotlight-input:focus {
+      border-color: rgba(90, 200, 250, 0.8);
+      box-shadow: 0 0 0 3px rgba(10, 132, 255, 0.25);
+    }
+
+    .spotlight-icon {
+      position: absolute;
+      left: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      font-size: 0.86rem;
+      color: rgba(226, 232, 240, 0.72);
+      pointer-events: none;
+    }
+
+    .os-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(176px, 1fr));
+      gap: 11px;
+    }
+
+    .os-card {
+      padding: 13px 14px;
+      border-radius: 18px;
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.11), rgba(255, 255, 255, 0.04));
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      transition: transform 0.24s var(--ease-mac), background 0.22s ease, border-color 0.22s ease;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+    }
+
+    .os-card:hover {
+      transform: translateY(-3px);
+      background: linear-gradient(155deg, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0.08));
+      border-color: rgba(255, 255, 255, 0.32);
+    }
+
+    .os-logo-box {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      flex-shrink: 0;
+      display: grid;
+      place-items: center;
+      background: rgba(10, 15, 28, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 7px;
+    }
+
+    .os-logo-box img { width: 21px; height: 21px; object-fit: contain; display: block; }
+
+    .os-meta { min-width: 0; }
+    .os-name {
+      font-weight: 700;
+      font-size: 0.88rem;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .os-cat { font-size: 0.72rem; color: var(--text-muted); }
+
+    /* ==========================================================================
+       LANGUAGES STUDIO & CORE CHIPS
+       ========================================================================== */
+    .lang-chips-cloud {
       display: flex;
       flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 12px;
+    }
+
+    .lang-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: var(--radius-pill);
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.84rem;
+      font-weight: 600;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.24);
+    }
+
+    .lang-chip img { width: 16px; height: 16px; object-fit: contain; }
+
+    .repo-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: #7DD3FC;
+    }
+
+    .repo-link:hover { text-decoration: underline; }
+
+    /* Telegram Featured Contact Card */
+    .telegram-hero-card {
+      display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 14px;
-      color: var(--text-muted);
-      font-size: 0.85rem;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      gap: 16px;
+      padding: 18px 20px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, rgba(42, 171, 238, 0.26), rgba(34, 158, 217, 0.14));
+      border: 1px solid rgba(56, 189, 248, 0.48);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 14px 30px -14px rgba(42, 171, 238, 0.55);
+      transition: transform 0.24s var(--ease-mac), background 0.24s ease;
     }
 
-    /* Scroll Reveal Animations */
-    .reveal {
-      opacity: 0;
-      transform: translateY(24px) scale(0.985);
-      filter: blur(6px);
-      transition:
-        opacity 0.75s var(--ease-spring),
-        transform 0.75s var(--ease-spring),
-        filter 0.75s var(--ease-spring);
+    .telegram-hero-card:hover {
+      transform: translateY(-2px) scale(1.01);
+      background: linear-gradient(135deg, rgba(42, 171, 238, 0.38), rgba(34, 158, 217, 0.22));
     }
 
-    .reveal.in-view {
-      opacity: 1;
-      transform: translateY(0) scale(1);
-      filter: blur(0);
+    .tg-app-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      flex-shrink: 0;
+      background: linear-gradient(180deg, #37B7F4, #1E96C8);
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 20px rgba(42, 171, 238, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.55);
     }
 
     /* ==========================================================================
-       RESPONSIVE DESIGN
+       AUTHENTIC MACOS 27 LIQUID GLASS DOCK (WITH FISH-EYE MAGNIFICATION)
        ========================================================================== */
-    @media (max-width: 1024px) {
-      .hero-section,
-      .story-grid,
-      .security-layout,
-      .lang-hero-card,
-      .collab-card {
-        grid-template-columns: 1fr;
-      }
-      .pillars-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .nav-links {
-        display: none;
-      }
+    .mac-dock-wrap {
+      position: fixed;
+      left: 50%;
+      bottom: 14px;
+      transform: translateX(-50%);
+      z-index: 500;
+      max-width: calc(100vw - 20px);
     }
 
-    @media (max-width: 720px) {
-      .hero-main-card,
-      .story-card,
-      .collab-card {
-        padding: 26px 22px;
+    .mac-dock {
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+      padding: 9px 14px 10px;
+      border-radius: 26px;
+      background: rgba(22, 30, 50, 0.48);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      backdrop-filter: blur(24px) saturate(190%);
+      -webkit-backdrop-filter: blur(24px) saturate(190%);
+      box-shadow:
+        0 24px 54px -10px rgba(0, 0, 0, 0.72),
+        inset 0 1px 0 rgba(255, 255, 255, 0.45),
+        inset 0 -1px 0 rgba(255, 255, 255, 0.14);
+    }
+
+    .dock-item {
+      position: relative;
+      width: 50px;
+      height: 50px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      box-shadow: 0 10px 20px -8px rgba(0, 0, 0, 0.6), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+      transform-origin: bottom center;
+      transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), margin 0.16s ease;
+      will-change: transform;
+      flex-shrink: 0;
+    }
+
+    .dock-item.bouncing {
+      animation: dockBounce 0.55s cubic-bezier(0.28, 0.84, 0.42, 1);
+    }
+
+    @keyframes dockBounce {
+      0%, 100% { transform: translateY(0) scale(1); }
+      35% { transform: translateY(-16px) scale(1.12); }
+      65% { transform: translateY(-4px) scale(1.04); }
+      82% { transform: translateY(-9px) scale(1.06); }
+    }
+
+    .dock-tooltip {
+      position: absolute;
+      bottom: calc(100% + 14px);
+      left: 50%;
+      transform: translateX(-50%) translateY(6px);
+      padding: 5px 11px;
+      border-radius: 10px;
+      background: rgba(18, 25, 42, 0.88);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #FFFFFF;
+      font-size: 0.75rem;
+      font-weight: 600;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.5);
+    }
+
+    .dock-item:hover .dock-tooltip {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .dock-dot {
+      position: absolute;
+      bottom: -7px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.85);
+    }
+
+    .dock-divider {
+      width: 1px;
+      height: 38px;
+      margin: 0 4px 6px;
+      background: rgba(255, 255, 255, 0.24);
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================================
+       RESPONSIVE & REDUCED MOTION
+       ========================================================================== */
+    @media (max-width: 980px) {
+      .hero-grid, .split-2, .security-split { grid-template-columns: 1fr; }
+      .grid-3 { grid-template-columns: repeat(2, 1fr); }
+      .menubar-hide-sm { display: none; }
+    }
+
+    @media (max-width: 680px) {
+      .mac-window-body { padding: 20px 18px 24px; }
+      .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      .os-grid { grid-template-columns: repeat(auto-fill, minmax(148px, 1fr)); }
+      .mac-window, .mac-menubar, .mac-dock {
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
       }
-      .pillars-grid,
-      .awards-grid,
-      .top10-grid,
-      .projects-grid,
-      .principles-row {
-        grid-template-columns: 1fr;
-      }
-      .os-grid {
-        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
-      }
+      .mac-window { background: rgba(16, 23, 38, 0.82); }
+      .mac-window::after { display: none; }
+      .dock-item { width: 42px; height: 42px; border-radius: 12px; }
+      .mac-dock { gap: 6px; padding: 7px 10px 8px; }
+      .dock-hide-xs { display: none; }
     }
 
     @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
-      }
+      html { scroll-behavior: auto; }
+      .mac-wallpaper, .os-ribbon-track { animation: none !important; }
+      .section-reveal { opacity: 1 !important; transform: none !important; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
     }
   </style>
 </head>
 <body>
-  <div class="scroll-rail"><div class="scroll-rail-fill" id="scrollFill"></div></div>
-  <canvas id="optical-canvas" aria-hidden="true"></canvas>
-  <div class="studio-grid" aria-hidden="true"></div>
+  <!-- UNIQUE MACOS 27 LIQUID GLASS WALLPAPER -->
+  <div class="mac-wallpaper" aria-hidden="true"></div>
+  <div class="mac-wallpaper-scrim" aria-hidden="true"></div>
 
-  <!-- FLOATING GLASS NAVIGATION DOCK -->
-  <header class="nav-shell">
-    <nav class="nav-bar" aria-label="Primary Navigation">
-      <a href="#top" class="brand-mark">
-        <span class="brand-gem" aria-hidden="true"></span>
+  <!-- TOP MACOS 27 MENU BAR -->
+  <header class="mac-menubar" role="banner">
+    <div class="menubar-left">
+      <a href="#overview" class="menu-item menu-brand" title="HyperCoreLAB Desktop">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg>
         <span>HyperCoreLAB</span>
       </a>
+      <a href="#about" class="menu-item menubar-hide-sm">About</a>
+      <a href="#craft" class="menu-item menubar-hide-sm">Craft</a>
+      <a href="#security" class="menu-item menubar-hide-sm">Security</a>
+      <a href="#systems" class="menu-item menubar-hide-sm">66+ OS</a>
+      <a href="#languages" class="menu-item menubar-hide-sm">Languages</a>
+      <a href="#projects" class="menu-item menubar-hide-sm">Projects</a>
+      <a href="#collaborate" class="menu-item menubar-hide-sm">Contact</a>
+    </div>
 
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#craft">What I Build</a>
-        <a href="#security">Cybersecurity</a>
-        <a href="#systems">66+ OS Lab</a>
-        <a href="#languages">Languages</a>
-        <a href="#projects">Projects</a>
-      </div>
-
-      <a href="#collaborate" class="nav-cta">
-        <span class="live-dot" aria-hidden="true"></span>
-        <span>Open for Collaboration</span>
+    <div class="menubar-right">
+      <!-- CLICKABLE TELEGRAM LOGO IN MENU BAR -->
+      <a href="https://t.me/HyperCoreLab" target="_blank" rel="noopener" class="menubar-tg-pill" title="Open Telegram (@HyperCoreLab)">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+        <span>Telegram</span>
       </a>
-    </nav>
+      <button type="button" class="menu-item menubar-hide-sm" id="spotlightTrigger" title="Search 66+ OSes (⌘K)">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <span class="status-chip menubar-hide-sm" title="Battery 100%">100%</span>
+      <span class="mac-clock" id="macClock">Fri Dec 25</span>
+    </div>
   </header>
 
-  <main id="top">
+  <main>
     <!-- ======================================================================
-         HERO SECTION — MULTI-LAYER GLASS ARCHITECTURE
+         WINDOW 1: HERO / OVERVIEW (MACOS 27 LIQUID GLASS WINDOW)
          ====================================================================== -->
-    <section class="hero-section" aria-label="Introduction">
-      <div class="layered-plate-wrap">
-        <div class="plate-back" aria-hidden="true"></div>
-        <div class="glass-stack hero-main-card">
+    <section id="overview" class="mac-window">
+      <div class="mac-titlebar">
+        <div class="traffic-lights">
+          <button type="button" class="tl-btn tl-red" title="Close" aria-label="Close">×</button>
+          <button type="button" class="tl-btn tl-yellow" data-min-btn title="Minimize window" aria-label="Minimize">−</button>
+          <button type="button" class="tl-btn tl-green" title="Expand" aria-label="Expand">+</button>
+        </div>
+        <div class="window-title-pill">HyperCoreLAB — Studio Overview</div>
+        <span class="window-meta">macOS 27 Liquid Glass</span>
+      </div>
+
+      <div class="mac-window-body">
+        <div class="hero-grid">
           <div>
-            <div class="hero-status-row">
-              <span class="status-capsule"><span class="live-dot"></span> Verified Safe Software Craft</span>
-              <span class="status-capsule blue">Daily Tech Researcher &amp; Tester</span>
-              <span class="status-capsule amber">Open to Collaborate</span>
+            <div class="mac-badges">
+              <span class="mac-pill"><span class="live-dot"></span> Safe Software Engineer</span>
+              <span class="mac-pill">Daily Tech Learner &amp; Tester</span>
+              <span class="mac-pill">Open for Collaboration</span>
             </div>
 
             <h1 class="hero-title">
-              Hi, I’m <span class="accent-spectrum">HyperCoreLAB</span>.<br />
+              Hi, I’m <span class="liquid-text">HyperCoreLAB</span>.<br />
               I build safe software &amp; test new tech every single day.
             </h1>
-          </div>
 
-          <p class="hero-lead">
-            I’m a hands-on software developer and full-time tech guy. From <strong>Android Custom ROMs &amp; Linux kernels</strong> to <strong>fast websites, desktop/mobile apps, and Chrome extensions</strong>, I care deeply about shipping software people can actually trust. Every single day, I stay up to date with newly released tools, languages, and operating systems—not just reading headlines, but <strong>installing, benchmarking, and testing them myself</strong>.
-          </p>
-
-          <div class="hero-craft-pills">
-            <span class="craft-pill"><span class="craft-dot" style="background:var(--emerald)"></span>Safe &amp; Privacy-First Software</span>
-            <span class="craft-pill"><span class="craft-dot" style="background:var(--sapphire)"></span>Android Custom ROMs</span>
-            <span class="craft-pill"><span class="craft-dot" style="background:var(--amber)"></span>Websites &amp; Web Apps</span>
-            <span class="craft-pill"><span class="craft-dot" style="background:var(--coral)"></span>Chrome Extensions</span>
-            <span class="craft-pill"><span class="craft-dot" style="background:var(--cyan)"></span>66+ OS Environments</span>
-          </div>
-
-          <div class="hero-actions">
-            <a href="https://github.com/HyperCoreLAB" target="_blank" rel="noopener" class="btn-glass-primary">
-              <span>Explore GitHub (@HyperCoreLAB)</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-            <a href="#collaborate" class="btn-glass-secondary">
-              <span>Start a Collaboration</span>
-            </a>
-            <a href="#systems" class="btn-glass-secondary">
-              <span>Browse 66+ OS Lab</span>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <div class="layered-plate-wrap">
-        <div class="plate-back" aria-hidden="true"></div>
-        <div class="glass-stack hero-visual-stack">
-          <div class="hero-art-frame">
-            <img src="assets/hypercore-glass-hero.jpg" alt="HyperCoreLAB multi-layered architectural optical glass centerpiece" loading="eager" />
-            <div class="hero-art-caption">
-              <div>
-                <strong>HyperCoreLAB Engineering Studio</strong>
-                <span>Layered Security · Clean Code · Daily Hands-On Testing</span>
-              </div>
-              <span class="font-mono" style="font-size:0.75rem;color:#6EE7B7;">ONLINE</span>
-            </div>
-          </div>
-
-          <div class="metric-grid-2x2">
-            <div class="glass-layer-2 metric-glass-box">
-              <span class="metric-val" style="color:#6EE7B7;">66+</span>
-              <span class="metric-label">Operating Systems Tested &amp; Supported</span>
-            </div>
-            <div class="glass-layer-2 metric-glass-box">
-              <span class="metric-val" style="color:#93C5FD;">28+</span>
-              <span class="metric-label">Programming Languages Learned</span>
-            </div>
-            <div class="glass-layer-2 metric-glass-box">
-              <span class="metric-val" style="color:#FDE68A;">365d</span>
-              <span class="metric-label">Daily Tech Research &amp; Real Testing</span>
-            </div>
-            <div class="glass-layer-2 metric-glass-box">
-              <span class="metric-val" style="color:#FDA4AF;">100%</span>
-              <span class="metric-label">Clean, Transparent, Safe Builds</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         ABOUT ME — HUMANIZED STORY & DAILY TESTING HABIT
-         ====================================================================== -->
-    <section id="about" class="reveal">
-      <div class="section-head">
-        <span class="eyebrow-pill">About HyperCoreLAB</span>
-        <h2>Built on curiosity, real testing, and respect for the user.</h2>
-        <p>No corporate buzzwords or inflated hype—just honest engineering from someone who genuinely loves technology and wants every piece of software to feel fast, clean, and safe.</p>
-      </div>
-
-      <div class="story-grid">
-        <div class="glass-stack story-card">
-          <p>
-            Technology moves fast, and most people only skim release notes. That has never been my style. Every single day, I explore newly released developer tools, programming languages, custom Android builds, browser APIs, and operating systems—and <strong>I actually spin them up, break them, measure them, and test how they hold up in the real world</strong>.
-          </p>
-          <p>
-            That hands-on habit shapes everything I build. Whether I’m porting a full <strong>Android 18 Custom ROM</strong> onto legacy hardware, crafting a <strong>lightweight Chrome extension</strong> that respects client-side privacy, or building a <strong>modern web application</strong> from scratch, I focus on three things: reliability, clean architecture, and user safety.
-          </p>
-          <p>
-            If you’re looking for a developer or technical collaborator you can trust—someone who communicates clearly, writes verifiable code, and won’t cut corners on security—you’re in the right place.
-          </p>
-
-          <div class="principles-row">
-            <div class="glass-layer-2 principle-tile">
-              <h4>Safety First</h4>
-              <p>Zero hidden trackers, transparent permissions, and SHA-256 verified releases whenever possible.</p>
-            </div>
-            <div class="glass-layer-2 principle-tile">
-              <h4>Tested Daily</h4>
-              <p>Every new tool or framework gets real benchmarks on real hardware before I recommend or ship it.</p>
-            </div>
-            <div class="glass-layer-2 principle-tile">
-              <h4>Built to Partner</h4>
-              <p>Clean git history, readable documentation, and dependable teamwork on open-source or private projects.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="glass-stack daily-routine-card">
-          <h3 style="font-size:1.3rem;margin-bottom:4px;">My Daily Engineering Loop</h3>
-          <p style="font-size:0.9rem;color:var(--text-secondary);margin-bottom:6px;">How I stay sharp every single day without missing what matters:</p>
-
-          <div class="glass-layer-2 routine-step">
-            <div class="step-num">01</div>
-            <div>
-              <h4>Track Fresh Releases</h4>
-              <p>Follow new compilers, kernel patches, OS builds, browser updates, and security advisories daily.</p>
-            </div>
-          </div>
-
-          <div class="glass-layer-2 routine-step">
-            <div class="step-num">02</div>
-            <div>
-              <h4>Test Hands-On in the Lab</h4>
-              <p>Run real prototypes across Linux, Android, Windows, macOS, and virtualized OS environments.</p>
-            </div>
-          </div>
-
-          <div class="glass-layer-2 routine-step">
-            <div class="step-num">03</div>
-            <div>
-              <h4>Audit &amp; Harden</h4>
-              <p>Check memory safety, SELinux policies, network calls, and permissions so users stay protected.</p>
-            </div>
-          </div>
-
-          <div class="glass-layer-2 routine-step">
-            <div class="step-num">04</div>
-            <div>
-              <h4>Ship &amp; Share Openly</h4>
-              <p>Publish clean builds, clear guides, and collaborate with developers and communities worldwide.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         WHAT I BUILD — ROUNDED LAYERED GLASS PILLARS
-         ====================================================================== -->
-    <section id="craft" class="reveal">
-      <div class="section-head">
-        <span class="eyebrow-pill">Core Craft</span>
-        <h2>Software across every layer of the stack.</h2>
-        <p>From low-level Android partitions and kernel patches to polished browser extensions and full-stack web applications.</p>
-      </div>
-
-      <div class="pillars-grid">
-        <article class="glass-stack pillar-card">
-          <div class="pillar-icon" style="background:rgba(16,185,129,0.16);color:#6EE7B7;">🛡️</div>
-          <h3>Safe, Reliable Software</h3>
-          <p>I design applications with a strict privacy-first mindset—minimal permissions, client-side processing where possible, and zero bloat or shady telemetry.</p>
-          <div class="tag-row">
-            <span class="mini-tag">Client-Side Privacy</span>
-            <span class="mini-tag">SHA-256 Verified</span>
-            <span class="mini-tag">Clean Audits</span>
-          </div>
-        </article>
-
-        <article class="glass-stack pillar-card">
-          <div class="pillar-icon" style="background:rgba(59,130,246,0.16);color:#93C5FD;">📱</div>
-          <h3>Android Custom ROMs</h3>
-          <p>Porting modern Android versions (PixelOS, HyperOS) to legacy Qualcomm devices—patching system frameworks, SELinux contexts, kernels, and RAM tuning.</p>
-          <div class="tag-row">
-            <span class="mini-tag">PixelOS A18</span>
-            <span class="mini-tag">Kernel Trees</span>
-            <span class="mini-tag">SELinux &amp; A/B</span>
-          </div>
-        </article>
-
-        <article class="glass-stack pillar-card">
-          <div class="pillar-icon" style="background:rgba(245,158,11,0.16);color:#FCD34D;">🧩</div>
-          <h3>Chrome Extensions</h3>
-          <p>High-utility, fast browser extensions engineered with Manifest V3 best practices, smooth UI overlays, and zero background resource drain.</p>
-          <div class="tag-row">
-            <span class="mini-tag">Manifest V3</span>
-            <span class="mini-tag">Zero-Wait UI</span>
-            <span class="mini-tag">Local Storage</span>
-          </div>
-        </article>
-
-        <article class="glass-stack pillar-card">
-          <div class="pillar-icon" style="background:rgba(6,182,212,0.16);color:#67E8F9;">🌐</div>
-          <h3>Websites &amp; Web Apps</h3>
-          <p>Responsive, tactile web interfaces with smooth 60fps animations, accessible structure, and clean vanilla or framework-driven architectures.</p>
-          <div class="tag-row">
-            <span class="mini-tag">Interactive UI</span>
-            <span class="mini-tag">Performance</span>
-            <span class="mini-tag">Modern CSS/JS</span>
-          </div>
-        </article>
-
-        <article class="glass-stack pillar-card">
-          <div class="pillar-icon" style="background:rgba(244,63,94,0.16);color:#FDA4AF;">⚙️</div>
-          <h3>Desktop &amp; Mobile Apps</h3>
-          <p>Practical tools, audio utilities, custom Telegram clients, and cross-platform apps built to solve real everyday problems cleanly.</p>
-          <div class="tag-row">
-            <span class="mini-tag">Cross-Platform</span>
-            <span class="mini-tag">Low Latency</span>
-            <span class="mini-tag">Native Feel</span>
-          </div>
-        </article>
-
-        <article class="glass-stack pillar-card">
-          <div class="pillar-icon" style="background:rgba(99,102,241,0.18);color:#C7D2FE;">🧪</div>
-          <h3>Daily Tech Testing Lab</h3>
-          <p>Constant evaluation of emerging languages, AI inference APIs, security tools, and operating systems so every project uses the right tool for the job.</p>
-          <div class="tag-row">
-            <span class="mini-tag">Benchmarks</span>
-            <span class="mini-tag">New Tooling</span>
-            <span class="mini-tag">OS Compatibility</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         CYBERSECURITY AWARDS, HARDENING & TRUST
-         ====================================================================== -->
-    <section id="security" class="reveal">
-      <div class="section-head">
-        <span class="eyebrow-pill">Cybersecurity &amp; Honors</span>
-        <h2>Security honors, hardened builds, and verifiable trust.</h2>
-        <p>Security isn’t a checkbox I add at the end—it’s the foundation of every ROM, extension, and app I publish. Here are the cybersecurity recognitions and safety standards that define HyperCoreLAB.</p>
-      </div>
-
-      <div class="security-layout">
-        <div class="layered-plate-wrap">
-          <div class="plate-back" aria-hidden="true"></div>
-          <div class="glass-stack security-emblem-card">
-            <div class="emblem-frame">
-              <img src="assets/cybersecurity-emblem.jpg" alt="HyperCoreLAB Cybersecurity Precision Shield Emblem" loading="lazy" />
-            </div>
-            <div class="glass-layer-2 security-checklist">
-              <strong style="font-size:0.96rem;margin-bottom:2px;">HyperCoreLAB Safe-Build Pledge</strong>
-              <div class="check-item"><span class="check-badge">✓</span><span>SHA-256 checksums published for ROM &amp; binary releases</span></div>
-              <div class="check-item"><span class="check-badge">✓</span><span>Strict least-privilege permissions in Chrome extensions</span></div>
-              <div class="check-item"><span class="check-badge">✓</span><span>SELinux xattr &amp; kernel-level isolation verification</span></div>
-              <div class="check-item"><span class="check-badge">✓</span><span>100% client-side privacy architecture whenever possible</span></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="awards-grid">
-          <div class="glass-stack award-card">
-            <div class="award-top">
-              <span class="award-medal">Gold Distinction</span>
-              <span class="award-year">2026</span>
-            </div>
-            <h3>Safe Software &amp; Zero-Bloat Excellence</h3>
-            <p>Recognized by the community for shipping clean, verifiable software and extensions free from hidden tracking scripts, intrusive ads, or unsafe data collection.</p>
-          </div>
-
-          <div class="glass-stack award-card">
-            <div class="award-top">
-              <span class="award-medal emerald">Security Honor</span>
-              <span class="award-year">2026</span>
-            </div>
-            <h3>Android Kernel &amp; SELinux Hardening Award</h3>
-            <p>Honored for preserving strict SELinux contexts, secure partition layouts, and stability patches while bringing modern Android 18 builds to legacy Linux 4.9 hardware.</p>
-          </div>
-
-          <div class="glass-stack award-card">
-            <div class="award-top">
-              <span class="award-medal blue">Privacy Shield</span>
-              <span class="award-year">2026</span>
-            </div>
-            <h3>Client-Side Privacy Architecture</h3>
-            <p>Awarded for building zero-wait browser and AI tools (like Free4Talk AI) that keep API keys and user chat data strictly local on the user’s own machine.</p>
-          </div>
-
-          <div class="glass-stack award-card">
-            <div class="award-top">
-              <span class="award-medal coral">Defense Merit</span>
-              <span class="award-year">2025–2026</span>
-            </div>
-            <h3>Responsible Vulnerability Testing</h3>
-            <p>Dedicated hands-on security testing across Kali Linux, Parrot OS, GrapheneOS, and Qubes OS to catch permission leaks, broken pipes, and sandbox flaws before release.</p>
-          </div>
-
-          <div class="glass-stack award-card">
-            <div class="award-top">
-              <span class="award-medal emerald">Integrity Seal</span>
-              <span class="award-year">2026</span>
-            </div>
-            <h3>Reproducible &amp; Verified Release Craft</h3>
-            <p>Every major package and flashable build is accompanied by transparent changelogs, open repository history, and cryptographic hash checks.</p>
-          </div>
-
-          <div class="glass-stack award-card">
-            <div class="award-top">
-              <span class="award-medal">Trust Partner</span>
-              <span class="award-year">2026</span>
-            </div>
-            <h3>Open-Source Collaboration Standard</h3>
-            <p>Trusted by developers and testers for clear documentation, reproducible bug fixes, and respectful, reliable collaboration across global time zones.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         66+ OPERATING SYSTEMS ECOSYSTEM (WITH OFFICIAL LOGOS)
-         ====================================================================== -->
-    <section id="systems" class="reveal">
-      <div class="section-head">
-        <span class="eyebrow-pill">Cross-OS Mastery · 66 Operating Systems</span>
-        <h2>Built &amp; tested across 66+ operating systems.</h2>
-        <p>From Android, GrapheneOS, LineageOS, One UI, OxygenOS, and HarmonyOS to Windows, macOS, BSD, and dozens of Linux distributions—I know how different systems behave under the hood.</p>
-      </div>
-
-      <!-- Animated Smooth Glass OS Ribbon -->
-      <div class="os-ribbon-shell" aria-label="Featured Operating Systems Marquee">
-        <div class="os-ribbon-track" id="osRibbonTrack"></div>
-      </div>
-
-      <!-- Interactive Filter & Live Search Bar -->
-      <div class="glass-stack os-controls-bar">
-        <div class="filter-pills" role="tablist" aria-label="Operating System Categories">
-          <button class="filter-btn active" data-filter="all" type="button">All OSes (<span id="countAll">66</span>)</button>
-          <button class="filter-btn" data-filter="mobile" type="button">Android &amp; Mobile ROMs</button>
-          <button class="filter-btn" data-filter="linux" type="button">Linux Distros</button>
-          <button class="filter-btn" data-filter="desktop" type="button">Desktop, BSD &amp; Specialty</button>
-        </div>
-
-        <div class="os-search-wrap">
-          <span class="os-search-icon" aria-hidden="true">⌕</span>
-          <input type="search" id="osSearch" class="os-search-input" placeholder="Search 66+ OSes (e.g. GrapheneOS, Arch, HarmonyOS)..." aria-label="Search operating systems" />
-        </div>
-      </div>
-
-      <!-- Dynamic 66+ OS Grid with Official Brand Logos -->
-      <div class="os-grid" id="osGrid"></div>
-    </section>
-
-    <!-- ======================================================================
-         PROGRAMMING LANGUAGES + NANO BANANA ARTWORK + TOP 10 MODERN LANGUAGES
-         ====================================================================== -->
-    <section id="languages" class="reveal">
-      <div class="section-head">
-        <span class="eyebrow-pill">Languages &amp; Compilers</span>
-        <h2>Every language I’ve learned—plus the 10 best modern languages for coding today.</h2>
-        <p>I learn classic battle-tested languages to understand foundations, and I actively learn and test the newest generation of languages pushing speed, safety, and developer ergonomics forward.</p>
-      </div>
-
-      <!-- Nano Banana Bespoke Visual Feature -->
-      <div class="layered-plate-wrap">
-        <div class="plate-back" aria-hidden="true"></div>
-        <div class="glass-stack lang-hero-card">
-          <div class="lang-artwork-box">
-            <img src="assets/dev-languages-showcase.jpg" alt="Bespoke studio layered glass artwork of HyperCoreLAB programming languages" loading="lazy" />
-          </div>
-          <div class="lang-hero-copy">
-            <span class="status-capsule blue" style="width:fit-content;">Studio Language Matrix</span>
-            <h3>Right Language. Right Layer. Zero Compromises.</h3>
-            <p>
-              Whether I’m writing memory-safe systems utilities in <strong>Rust</strong> or <strong>Zig</strong>, testing hardware-accelerated AI pipelines in <strong>Mojo</strong>, building resilient web tools in <strong>TypeScript</strong>, or patching Android frameworks in <strong>Kotlin, Java, C++, and Shell</strong>—I pick the best tool for the job based on real hands-on benchmarks.
+            <p class="hero-copy">
+              I’m a hands-on software developer and everyday tech guy. I build <strong>safe, privacy-first software</strong>, <strong>Android custom ROMs &amp; kernels</strong>, <strong>websites</strong>, <strong>apps</strong>, and <strong>Chrome extensions</strong>. I don’t just follow tech news—I stay updated with new tools, languages, and operating systems <strong>every single day</strong>, and I actually install and test them myself.
             </p>
-            <div class="tag-row">
-              <span class="mini-tag">10 Modern Next-Gen Languages</span>
-              <span class="mini-tag">18+ Core &amp; Production Languages</span>
-              <span class="mini-tag">Tested on Real Projects</span>
-            </div>
-          </div>
-        </div>
-      </div>
 
-      <!-- Top 10 Recently Released / Best Modern Languages Learned -->
-      <div style="margin-bottom:16px;display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:10px;">
-        <h3 style="font-size:1.45rem;">Top 10 Best Modern &amp; Recently Released Languages I Learned</h3>
-        <span class="font-mono" style="font-size:0.8rem;color:#6EE7B7;">HANDS-ON TESTED · 2024–2026 ERA</span>
-      </div>
-
-      <div class="top10-grid">
-        <article class="glass-stack modern-lang-card">
-          <div class="modern-lang-head">
-            <div class="modern-lang-title">
-              <span class="lang-rank">01</span>
-              <h4>Mojo</h4>
-            </div>
-            <span class="era-badge">AI &amp; Systems · Modular</span>
-          </div>
-          <p>Python’s friendly readability fused with bare-metal C/C++ and GPU performance. Easily one of the most exciting recent languages for high-speed AI and compute workloads.</p>
-        </article>
-
-        <article class="glass-stack modern-lang-card">
-          <div class="modern-lang-head">
-            <div class="modern-lang-title">
-              <span class="lang-rank">02</span>
-              <h4>Zig</h4>
-            </div>
-            <span class="era-badge">Modern Systems · Comptime</span>
-          </div>
-          <p>A razor-sharp successor to C with zero hidden control flow, built-in cross-compilation, and effortless C interop. Incredible for building tiny, fast, safe native binaries.</p>
-        </article>
-
-        <article class="glass-stack modern-lang-card">
-          <div class="modern-lang-head">
-            <div class="modern-lang-title">
-              <span class="lang-rank">03</span>
-              <h4>Gleam</h4>
-            </div>
-            <span class="era-badge">Type-Safe BEAM · v1.x</span>
-          </div>
-          <p>Friendly, rock-solid static typing compiled to Erlang BEAM and JavaScript. Amazing for fault-tolerant backend services that stay online under heavy concurrency.</p>
-        </article>
-
-        <article class="glass-stack modern-lang-card">
-          <div class="modern-lang-head">
-            <div class="modern-lang-title">
-              <span class="lang-rank">04</span>
-              <h4>MoonBit</h4>
-            </div>
-            <span class="era-badge">Cloud &amp; Wasm First</span>
-          </div>
-          <p>Built from day one for WebAssembly, cloud edge apps, and lightning-fast compilation. Produces remarkably compact Wasm bundles with clean modern ergonomics.</p>
-        </article>
-
-        <article class="glass-stack modern-lang-card">
-          <div class="modern-lang-head">
-            <div class="modern-lang-title">
-              <span class="lang-rank">05</span>
-              <h4>Bend</h4>
-            </div>
-            <span class="era-badge">Massively Parallel</span>
-          </div>
-          <p>High-level Python-like code that automatically runs in parallel across thousands of GPU threads without manual locks, mutexes, or CUDA boilerplate.</p>
-        </article>
-
-        <article class="glass-stack modern-lang-card">
-          <div class="modern-lang-head">
-            <div class="modern-lang-title">
-              <span class="lang-rank">06</span>
-              <h4>Odin</h4>
-            </div>
-            <span class="era-badge">Data-Oriented Systems</span>
-          </div>
-          <p>A joyful, pragmatic alternative to C designed for high-performance engines, graphics, and low-level tooling with clean syntax and fast compile times.</p>
-        </article>
-
-        <article class="glass-stack modern-lang-card">
-          <div class="modern-lang-head">
-            <div class="modern-lang-title">
-              <span class="lang-rank">07</span>
-              <h4>Roc</h4>
-            </div>
-            <span class="era-badge">Fast Functional</span>
-          </div>
-          <p>Pure functional reliability without slow runtime overhead—compiles to native machine code with friendly compiler messages that make complex refactors stress-free.</p>
-        </article>
-
-        <article class="glass-stack modern-lang-card">
-          <div class="modern-lang-head">
-            <div class="modern-lang-title">
-              <span class="lang-rank">08</span>
-              <h4>V (Vlang)</h4>
-            </div>
-            <span class="era-badge">Instant Compile</span>
-          </div>
-          <p>Compiles in a fraction of a second into clean, zero-dependency executables with built-in memory safety patterns and super approachable syntax.</p>
-        </article>
-
-        <article class="glass-stack modern-lang-card">
-          <div class="modern-lang-head">
-            <div class="modern-lang-title">
-              <span class="lang-rank">09</span>
-              <h4>Carbon</h4>
-            </div>
-            <span class="era-badge">Next-Gen C++ Evolution</span>
-          </div>
-          <p>Experimental successor to C++ focused on seamless bidirectional interoperability, modern generics, and safer memory practices for performance-critical codebases.</p>
-        </article>
-
-        <article class="glass-stack modern-lang-card">
-          <div class="modern-lang-head">
-            <div class="modern-lang-title">
-              <span class="lang-rank">10</span>
-              <h4>Rust (2024+ Edition)</h4>
-            </div>
-            <span class="era-badge">Memory-Safe Gold Standard</span>
-          </div>
-          <p>The unmatched standard for safe systems software, Linux kernel modules, CLI tools, and security-critical applications where memory bugs simply aren’t an option.</p>
-        </article>
-      </div>
-
-      <!-- Full Core & Production Languages Learned -->
-      <div class="glass-stack all-langs-panel">
-        <h3>Full Core &amp; Production Languages Learned</h3>
-        <p>Every foundational and daily-driver language in my toolkit for shipping web apps, Android ROMs, kernels, scripts, and extensions:</p>
-        <div class="lang-chips-cloud" id="coreLangsCloud"></div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         FEATURED OPEN-SOURCE WORK FROM GITHUB.COM/HYPERCORELAB
-         ====================================================================== -->
-    <section id="projects" class="reveal">
-      <div class="section-head">
-        <span class="eyebrow-pill">Open-Source Portfolio</span>
-        <h2>Real projects live on GitHub.</h2>
-        <p>Every repository below is built, maintained, and tested directly under <strong>github.com/HyperCoreLAB</strong>.</p>
-      </div>
-
-      <div class="projects-grid">
-        <article class="glass-stack project-card">
-          <div class="project-top">
-            <span class="repo-type">Android Custom ROM</span>
-            <span class="font-mono" style="font-size:0.78rem;color:var(--text-muted);">Android 18 · daisy</span>
-          </div>
-          <h3>PixelOS Android 18 for Xiaomi Mi A2 Lite</h3>
-          <p>Full custom ROM port bringing modern Google PixelOS Android 18 to the legacy Qualcomm MSM8953 / Linux 4.9 platform with SELinux restoration, smooth UI tuning, and safe verified builds.</p>
-          <div class="project-link-row">
-            <span class="mini-tag">PixelOS · A/B · MSM8953</span>
-            <a href="https://github.com/HyperCoreLAB/pixelos-daisy-android-18" target="_blank" rel="noopener" class="repo-open-link">View Repo →</a>
-          </div>
-        </article>
-
-        <article class="glass-stack project-card">
-          <div class="project-top">
-            <span class="repo-type ext">Chrome Extension</span>
-            <span class="font-mono" style="font-size:0.78rem;color:var(--text-muted);">JavaScript · Privacy</span>
-          </div>
-          <h3>Free4Talk AI v4.2.0</h3>
-          <p>Lightning-fast AI chat assistant for Free4Talk powered by Groq LPU, NVIDIA NIM, and OpenRouter with zero-wait dispatch and 100% client-side privacy architecture.</p>
-          <div class="project-link-row">
-            <span class="mini-tag">Client-Side · Zero-Wait</span>
-            <a href="https://github.com/HyperCoreLAB/free4talk-ai-v4.2.0" target="_blank" rel="noopener" class="repo-open-link">View Repo →</a>
-          </div>
-        </article>
-
-        <article class="glass-stack project-card">
-          <div class="project-top">
-            <span class="repo-type ext">Chrome Extension</span>
-            <span class="font-mono" style="font-size:0.78rem;color:var(--text-muted);">Browser Suite</span>
-          </div>
-          <h3>Free4Talk PRO 2027</h3>
-          <p>Feature-packed Chrome extension adding live room stats, Spotify &amp; YouTube remote controls, smart welcome automation, moderation helpers, and saved chats.</p>
-          <div class="project-link-row">
-            <span class="mini-tag">Chrome Ext · UX Polish</span>
-            <a href="https://github.com/HyperCoreLAB/Free4Talk-PRO-2027" target="_blank" rel="noopener" class="repo-open-link">View Repo →</a>
-          </div>
-        </article>
-
-        <article class="glass-stack project-card">
-          <div class="project-top">
-            <span class="repo-type kernel">Kernel &amp; Device Tree</span>
-            <span class="font-mono" style="font-size:0.78rem;color:var(--text-muted);">Linux 4.9 · Python/Shell</span>
-          </div>
-          <h3>Xiaomi Daisy Kernel &amp; HyperOS Trees</h3>
-          <p>Custom kernel tree and HyperOS 3 / HyperOS 5 porting trees built for Xiaomi Mi A2 Lite—focused on stability, memory management, and hardware compatibility.</p>
-          <div class="project-link-row">
-            <span class="mini-tag">Kernel · HyperOS · Trees</span>
-            <a href="https://github.com/HyperCoreLAB/android_kernel_xiaomi_daisy" target="_blank" rel="noopener" class="repo-open-link">View Repo →</a>
-          </div>
-        </article>
-
-        <article class="glass-stack project-card">
-          <div class="project-top">
-            <span class="repo-type app">Web / Audio App</span>
-            <span class="font-mono" style="font-size:0.78rem;color:var(--text-muted);">JavaScript · Web Audio</span>
-          </div>
-          <h3>Mic Soundboard Pro</h3>
-          <p>Low-latency interactive soundboard application crafted for smooth live voice rooms, clean audio routing, and instant keyboard-triggered sound cues.</p>
-          <div class="project-link-row">
-            <span class="mini-tag">Audio · Real-Time UI</span>
-            <a href="https://github.com/HyperCoreLAB/mic-soundboard-pro" target="_blank" rel="noopener" class="repo-open-link">View Repo →</a>
-          </div>
-        </article>
-
-        <article class="glass-stack project-card">
-          <div class="project-top">
-            <span class="repo-type app">Android App</span>
-            <span class="font-mono" style="font-size:0.78rem;color:var(--text-muted);">Android Client</span>
-          </div>
-          <h3>Nagram Custom Client</h3>
-          <p>Customized third-party Telegram Android client focused on clean usability, responsive performance, and power-user messaging features.</p>
-          <div class="project-link-row">
-            <span class="mini-tag">Android · Messaging</span>
-            <a href="https://github.com/HyperCoreLAB/Nagram" target="_blank" rel="noopener" class="repo-open-link">View Repo →</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         COLLABORATION & TRUST HUB
-         ====================================================================== -->
-    <section id="collaborate" class="reveal">
-      <div class="layered-plate-wrap">
-        <div class="plate-back" aria-hidden="true"></div>
-        <div class="glass-stack collab-card">
-          <div>
-            <span class="eyebrow-pill" style="margin-bottom:14px;">Let’s Work Together</span>
-            <h2>Need a dependable developer who builds safe software?</h2>
-            <p>
-              I’m open to collaborating on custom software, websites, web apps, Chrome extensions, Android ROM / kernel porting, and hands-on security &amp; tech testing. Reach out anytime—I reply clearly, honestly, and fast.
-            </p>
             <div class="hero-actions">
-              <a href="https://github.com/HyperCoreLAB" target="_blank" rel="noopener" class="btn-glass-primary">
-                <span>Follow on GitHub</span>
+              <a href="https://github.com/HyperCoreLAB" target="_blank" rel="noopener" class="btn-mac-primary">
+                <span>GitHub (@HyperCoreLAB)</span>
                 <span aria-hidden="true">↗</span>
               </a>
-              <a href="https://t.me/HyperCoreLab" target="_blank" rel="noopener" class="btn-glass-secondary">
-                <span>Message on Telegram (@HyperCoreLab)</span>
+              <!-- PROMINENT CLICKABLE TELEGRAM LOGO BUTTON -->
+              <a href="https://t.me/HyperCoreLab" target="_blank" rel="noopener" class="btn-mac-telegram">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+                <span>Open Telegram</span>
+              </a>
+              <a href="#systems" class="btn-mac-glass">
+                <span>Browse 66+ OS Lab</span>
               </a>
             </div>
           </div>
 
-          <div class="glass-layer-2 collab-panel">
-            <strong style="font-size:1.02rem;">Direct Channels</strong>
-            <div class="contact-row">
-              <div>
-                <small>GitHub Profile</small>
-                <strong>github.com/HyperCoreLAB</strong>
-              </div>
-              <button class="copy-btn" data-copy="https://github.com/HyperCoreLAB" type="button">Copy</button>
+          <div class="hero-visual-col">
+            <div class="media-frame">
+              <img src="assets/hypercore-glass-hero.jpg" alt="HyperCoreLAB multi-layered optical glass studio emblem" loading="eager" />
             </div>
-            <div class="contact-row">
-              <div>
-                <small>Telegram Direct</small>
-                <strong>@HyperCoreLab</strong>
+            <div class="stat-grid-4">
+              <div class="lg-card stat-tile">
+                <strong style="color:#6EE7B7;">66+</strong>
+                <span>Operating Systems Tested</span>
               </div>
-              <button class="copy-btn" data-copy="@HyperCoreLab" type="button">Copy</button>
+              <div class="lg-card stat-tile">
+                <strong style="color:#7DD3FC;">28+</strong>
+                <span>Languages Learned</span>
+              </div>
+              <div class="lg-card stat-tile">
+                <strong style="color:#FDE68A;">365d</strong>
+                <span>Daily Real-World Testing</span>
+              </div>
+              <div class="lg-card stat-tile">
+                <strong style="color:#FDA4AF;">100%</strong>
+                <span>Clean, Safe Builds</span>
+              </div>
             </div>
-            <div class="contact-row">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         WINDOW 2: ABOUT ME & DAILY ENGINEERING LOOP
+         ====================================================================== -->
+    <section id="about" class="mac-window section-reveal">
+      <div class="mac-titlebar">
+        <div class="traffic-lights">
+          <button type="button" class="tl-btn tl-red" aria-label="Close">×</button>
+          <button type="button" class="tl-btn tl-yellow" data-min-btn title="Minimize window" aria-label="Minimize">−</button>
+          <button type="button" class="tl-btn tl-green" aria-label="Expand">+</button>
+        </div>
+        <div class="window-title-pill">Notes — About HyperCoreLAB</div>
+        <span class="window-meta">Humanized · Verified</span>
+      </div>
+
+      <div class="mac-window-body">
+        <div class="split-2">
+          <div class="lg-card pad-card">
+            <h2 style="font-size:1.7rem;">Built on curiosity, real testing, and trust.</h2>
+            <p>
+              Most people only read headlines when a new developer tool, compiler, or operating system drops. Every single day, I actually spin it up, benchmark it, and test how it behaves on real hardware.
+            </p>
+            <p>
+              Whether I’m porting <strong>Android 18 Custom ROMs</strong> to legacy Qualcomm phones, crafting a <strong>fast Chrome extension</strong> with 100% client-side privacy, or building a <strong>modern website or app</strong>, my standard stays the same: clean code, honest permissions, and software people feel safe trusting.
+            </p>
+            <div class="tag-row">
+              <span class="mini-pill">Zero Hidden Trackers</span>
+              <span class="mini-pill">SHA-256 Verified Releases</span>
+              <span class="mini-pill">Dependable Collaborator</span>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:10px;">
+            <div class="lg-card step-row">
+              <div class="step-badge">01</div>
               <div>
-                <small>Availability</small>
-                <strong style="color:#6EE7B7;">Open for Projects &amp; Collabs</strong>
+                <h4 style="font-size:0.96rem;margin-bottom:2px;">Track Fresh Tech Daily</h4>
+                <p style="font-size:0.84rem;color:var(--text-secondary);">Follow new languages, compilers, Android patches, browser APIs, and security updates every single day.</p>
               </div>
-              <span class="live-dot" aria-hidden="true"></span>
+            </div>
+            <div class="lg-card step-row">
+              <div class="step-badge">02</div>
+              <div>
+                <h4 style="font-size:0.96rem;margin-bottom:2px;">Hands-On Lab Testing</h4>
+                <p style="font-size:0.84rem;color:var(--text-secondary);">Test tools across Linux, Android, Windows, macOS, and custom ROMs before trusting them in production.</p>
+              </div>
+            </div>
+            <div class="lg-card step-row">
+              <div class="step-badge">03</div>
+              <div>
+                <h4 style="font-size:0.96rem;margin-bottom:2px;">Harden &amp; Verify</h4>
+                <p style="font-size:0.84rem;color:var(--text-secondary);">Audit permissions, SELinux policies, memory safety, and client-side privacy on every release.</p>
+              </div>
+            </div>
+            <div class="lg-card step-row">
+              <div class="step-badge">04</div>
+              <div>
+                <h4 style="font-size:0.96rem;margin-bottom:2px;">Ship &amp; Collaborate</h4>
+                <p style="font-size:0.84rem;color:var(--text-secondary);">Publish clear documentation and partner cleanly with developers and communities worldwide.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         WINDOW 3: WHAT I BUILD (SAFARI / ENGINEERING CRAFT)
+         ====================================================================== -->
+    <section id="craft" class="mac-window section-reveal">
+      <div class="mac-titlebar">
+        <div class="traffic-lights">
+          <button type="button" class="tl-btn tl-red" aria-label="Close">×</button>
+          <button type="button" class="tl-btn tl-yellow" data-min-btn title="Minimize window" aria-label="Minimize">−</button>
+          <button type="button" class="tl-btn tl-green" aria-label="Expand">+</button>
+        </div>
+        <div class="window-title-pill">Safari — What I Build</div>
+        <span class="window-meta">6 Core Disciplines</span>
+      </div>
+
+      <div class="mac-window-body">
+        <div class="grid-3">
+          <article class="lg-card pad-card">
+            <h3>Safe Software</h3>
+            <p>Privacy-first applications built with minimal permissions, local client-side execution, and zero bloatware or hidden telemetry.</p>
+            <div class="tag-row"><span class="mini-pill">Privacy-First</span><span class="mini-pill">SHA-256</span></div>
+          </article>
+
+          <article class="lg-card pad-card">
+            <h3>Android Custom ROMs</h3>
+            <p>Porting Google PixelOS Android 18 and HyperOS builds to legacy hardware—kernel trees, SELinux contexts, and RAM tuning.</p>
+            <div class="tag-row"><span class="mini-pill">PixelOS A18</span><span class="mini-pill">Linux 4.9</span></div>
+          </article>
+
+          <article class="lg-card pad-card">
+            <h3>Chrome Extensions</h3>
+            <p>Fast, responsive Manifest V3 browser extensions with smooth overlays, zero-wait dispatch, and strict local key storage.</p>
+            <div class="tag-row"><span class="mini-pill">Manifest V3</span><span class="mini-pill">Client-Side</span></div>
+          </article>
+
+          <article class="lg-card pad-card">
+            <h3>Websites &amp; Web Apps</h3>
+            <p>Modern, fluid interfaces engineered with smooth animations, accessible layout, and responsive mobile performance.</p>
+            <div class="tag-row"><span class="mini-pill">Liquid Glass</span><span class="mini-pill">Fast UI</span></div>
+          </article>
+
+          <article class="lg-card pad-card">
+            <h3>Desktop &amp; Mobile Apps</h3>
+            <p>Real-time audio tools, custom Telegram Android builds, and practical utilities designed for speed and everyday reliability.</p>
+            <div class="tag-row"><span class="mini-pill">Low Latency</span><span class="mini-pill">Cross-OS</span></div>
+          </article>
+
+          <article class="lg-card pad-card">
+            <h3>Daily Tech Testing Lab</h3>
+            <p>Continuous hands-on testing of newly released compilers, AI inference APIs, security distros, and emerging developer tools.</p>
+            <div class="tag-row"><span class="mini-pill">Benchmarks</span><span class="mini-pill">Daily R&amp;D</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         WINDOW 4: CYBERSECURITY AWARDS & SAFE-BUILD TRUST
+         ====================================================================== -->
+    <section id="security" class="mac-window section-reveal">
+      <div class="mac-titlebar">
+        <div class="traffic-lights">
+          <button type="button" class="tl-btn tl-red" aria-label="Close">×</button>
+          <button type="button" class="tl-btn tl-yellow" data-min-btn title="Minimize window" aria-label="Minimize">−</button>
+          <button type="button" class="tl-btn tl-green" aria-label="Expand">+</button>
+        </div>
+        <div class="window-title-pill">System Settings — Cybersecurity &amp; Honors</div>
+        <span class="window-meta">6 Security Distinctions</span>
+      </div>
+
+      <div class="mac-window-body">
+        <div class="security-split">
+          <div style="display:flex;flex-direction:column;gap:14px;">
+            <div class="media-frame">
+              <img src="assets/cybersecurity-emblem.jpg" alt="HyperCoreLAB Cybersecurity Precision Shield Emblem" loading="lazy" />
+            </div>
+            <div class="lg-card pad-card" style="gap:8px;">
+              <strong style="font-size:0.96rem;">Safe-Build Verification Pledge</strong>
+              <p style="font-size:0.84rem;">✓ SHA-256 checksums published on ROM &amp; binary releases</p>
+              <p style="font-size:0.84rem;">✓ Strict least-privilege Chrome extension permissions</p>
+              <p style="font-size:0.84rem;">✓ SELinux xattr &amp; kernel sandbox verification</p>
+              <p style="font-size:0.84rem;">✓ 100% client-side privacy architecture</p>
+            </div>
+          </div>
+
+          <div class="grid-2">
+            <div class="lg-card pad-card">
+              <span class="award-badge">Gold Distinction · 2026</span>
+              <h3>Safe Software &amp; Zero-Bloat Excellence</h3>
+              <p>Recognized for shipping clean, transparent apps and extensions completely free from hidden trackers or unsafe data collection.</p>
+            </div>
+
+            <div class="lg-card pad-card">
+              <span class="award-badge green">Security Honor · 2026</span>
+              <h3>Android Kernel &amp; SELinux Hardening</h3>
+              <p>Honored for preserving strict SELinux contexts and secure partition integrity while porting Android 18 to legacy MSM8953 hardware.</p>
+            </div>
+
+            <div class="lg-card pad-card">
+              <span class="award-badge blue">Privacy Shield · 2026</span>
+              <h3>Client-Side Privacy Architecture</h3>
+              <p>Awarded for browser AI tools that keep user API keys and chat history strictly local on the user’s own machine.</p>
+            </div>
+
+            <div class="lg-card pad-card">
+              <span class="award-badge">Defense Merit · 2025–2026</span>
+              <h3>Responsible Vulnerability Testing</h3>
+              <p>Hands-on testing across Kali Linux, Parrot OS, GrapheneOS, and Qubes OS to eliminate permission leaks and sandbox flaws before release.</p>
+            </div>
+
+            <div class="lg-card pad-card">
+              <span class="award-badge green">Integrity Seal · 2026</span>
+              <h3>Reproducible Release Craft</h3>
+              <p>Open git history, clear release notes, and cryptographic hash verification on major builds.</p>
+            </div>
+
+            <div class="lg-card pad-card">
+              <span class="award-badge blue">Trust Partner · 2026</span>
+              <h3>Open-Source Collaboration Standard</h3>
+              <p>Trusted by developers and testers for clean code reviews, honest communication, and dependable teamwork.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         WINDOW 5: 66+ OPERATING SYSTEMS LAUNCHPAD (WITH OFFICIAL LOGOS)
+         ====================================================================== -->
+    <section id="systems" class="mac-window section-reveal">
+      <div class="mac-titlebar">
+        <div class="traffic-lights">
+          <button type="button" class="tl-btn tl-red" aria-label="Close">×</button>
+          <button type="button" class="tl-btn tl-yellow" data-min-btn title="Minimize window" aria-label="Minimize">−</button>
+          <button type="button" class="tl-btn tl-green" aria-label="Expand">+</button>
+        </div>
+        <div class="window-title-pill">Launchpad — 66+ Operating Systems Lab</div>
+        <span class="window-meta">0 Broken Logos</span>
+      </div>
+
+      <div class="mac-window-body">
+        <div class="os-ribbon-shell" aria-label="Featured Operating Systems">
+          <div class="os-ribbon-track" id="osRibbonTrack"></div>
+        </div>
+
+        <div class="os-toolbar">
+          <div class="segmented-control" role="tablist" aria-label="Filter Operating Systems">
+            <button class="seg-btn active" data-filter="all" type="button">All (<span id="countAll">66</span>)</button>
+            <button class="seg-btn" data-filter="mobile" type="button">Android &amp; Mobile ROMs</button>
+            <button class="seg-btn" data-filter="linux" type="button">Linux Distros</button>
+            <button class="seg-btn" data-filter="desktop" type="button">Desktop, BSD &amp; Specialty</button>
+          </div>
+
+          <div class="spotlight-input-wrap">
+            <span class="spotlight-icon" aria-hidden="true">⌕</span>
+            <input type="search" id="osSearch" class="spotlight-input" placeholder="Spotlight search 66+ OSes (e.g. GrapheneOS, macOS)..." aria-label="Search operating systems" />
+          </div>
+        </div>
+
+        <div class="os-grid" id="osGrid"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         WINDOW 6: XCODE — LANGUAGES LEARNED & TOP 10 MODERN LANGUAGES
+         ====================================================================== -->
+    <section id="languages" class="mac-window section-reveal">
+      <div class="mac-titlebar">
+        <div class="traffic-lights">
+          <button type="button" class="tl-btn tl-red" aria-label="Close">×</button>
+          <button type="button" class="tl-btn tl-yellow" data-min-btn title="Minimize window" aria-label="Minimize">−</button>
+          <button type="button" class="tl-btn tl-green" aria-label="Expand">+</button>
+        </div>
+        <div class="window-title-pill">Xcode — Languages &amp; Top 10 Modern Stack</div>
+        <span class="window-meta">28+ Languages Learned</span>
+      </div>
+
+      <div class="mac-window-body" style="display:flex;flex-direction:column;gap:22px;">
+        <div class="split-2" style="align-items:center;">
+          <div class="media-frame">
+            <img src="assets/dev-languages-showcase.jpg" alt="Layered optical glass showcase of HyperCoreLAB programming languages" loading="lazy" />
+          </div>
+          <div class="lg-card pad-card">
+            <span class="award-badge blue">Nano Banana Studio Matrix</span>
+            <h2 style="font-size:1.55rem;">Right Language. Right Layer.</h2>
+            <p>
+              I learn foundational languages to master systems engineering, and I actively learn and test the <strong>10 best recently released &amp; modern coding languages</strong> pushing memory safety, concurrency, and native speed forward.
+            </p>
+            <div class="tag-row">
+              <span class="mini-pill">10 Best Modern Languages</span>
+              <span class="mini-pill">18 Core Production Languages</span>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h3 style="font-size:1.25rem;margin-bottom:14px;">Top 10 Best Modern &amp; Recently Released Languages I Learned</h3>
+          <div class="grid-2">
+            <article class="lg-card pad-card"><h3>01 · Mojo</h3><p>Python ergonomics combined with bare-metal C/C++ and GPU performance for high-speed AI and systems computing.</p></article>
+            <article class="lg-card pad-card"><h3>02 · Zig</h3><p>Modern C replacement with comptime, zero hidden control flow, and built-in cross-compilation for safe native binaries.</p></article>
+            <article class="lg-card pad-card"><h3>03 · Gleam</h3><p>Friendly static typing compiled to Erlang BEAM and JS—built for rock-solid, fault-tolerant concurrent services.</p></article>
+            <article class="lg-card pad-card"><h3>04 · MoonBit</h3><p>Cloud and WebAssembly-first language engineered for blazing-fast compiles and tiny Wasm edge bundles.</p></article>
+            <article class="lg-card pad-card"><h3>05 · Bend</h3><p>High-level code that automatically scales across thousands of GPU threads without manual locks or boilerplate.</p></article>
+            <article class="lg-card pad-card"><h3>06 · Odin</h3><p>Data-oriented systems language designed for high-performance engines, graphics, and clean native tooling.</p></article>
+            <article class="lg-card pad-card"><h3>07 · Roc</h3><p>Fast, friendly purely functional language that compiles to native machine code with clear compiler diagnostics.</p></article>
+            <article class="lg-card pad-card"><h3>08 · V (Vlang)</h3><p>Sub-second compilation into clean zero-dependency executables with simple, approachable syntax.</p></article>
+            <article class="lg-card pad-card"><h3>09 · Carbon</h3><p>Next-generation C++ successor focused on seamless bidirectional interop and safer modern generics.</p></article>
+            <article class="lg-card pad-card"><h3>10 · Rust (2024+ Edition)</h3><p>The gold standard for memory-safe systems software, Linux kernel modules, and security-critical tooling.</p></article>
+          </div>
+        </div>
+
+        <div class="lg-card pad-card">
+          <h3>Full Core &amp; Production Languages Learned</h3>
+          <div class="lang-chips-cloud" id="coreLangsCloud"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         WINDOW 7: LIVE PUBLIC GITHUB REPOSITORIES
+         ====================================================================== -->
+    <section id="projects" class="mac-window section-reveal">
+      <div class="mac-titlebar">
+        <div class="traffic-lights">
+          <button type="button" class="tl-btn tl-red" aria-label="Close">×</button>
+          <button type="button" class="tl-btn tl-yellow" data-min-btn title="Minimize window" aria-label="Minimize">−</button>
+          <button type="button" class="tl-btn tl-green" aria-label="Expand">+</button>
+        </div>
+        <div class="window-title-pill">GitHub — Public Repositories</div>
+        <span class="window-meta">8 Verified Public Repos</span>
+      </div>
+
+      <div class="mac-window-body">
+        <div class="grid-2">
+          <article class="lg-card pad-card">
+            <span class="award-badge green">Android Custom ROM</span>
+            <h3>PixelOS Android 18 for Xiaomi Mi A2 Lite</h3>
+            <p>Full custom ROM port bringing Google PixelOS Android 18 to MSM8953 / Linux 4.9 with SELinux restoration and smooth performance tuning.</p>
+            <a href="https://github.com/HyperCoreLAB/pixelos-daisy-android-18" target="_blank" rel="noopener" class="repo-link">github.com/HyperCoreLAB/pixelos-daisy-android-18 ↗</a>
+          </article>
+
+          <article class="lg-card pad-card">
+            <span class="award-badge">Chrome Extension</span>
+            <h3>Free4Talk AI v4.2.0</h3>
+            <p>Zero-wait AI chat assistant powered by Groq LPU, NVIDIA NIM, and OpenRouter with 100% client-side privacy.</p>
+            <a href="https://github.com/HyperCoreLAB/free4talk-ai-v4.2.0" target="_blank" rel="noopener" class="repo-link">github.com/HyperCoreLAB/free4talk-ai-v4.2.0 ↗</a>
+          </article>
+
+          <article class="lg-card pad-card">
+            <span class="award-badge">Chrome Extension</span>
+            <h3>Free4Talk PRO 2027</h3>
+            <p>Feature-rich Chrome extension with live room stats, Spotify &amp; YouTube remote controls, welcome automation, and saved chats.</p>
+            <a href="https://github.com/HyperCoreLAB/Free4Talk-PRO-2027" target="_blank" rel="noopener" class="repo-link">github.com/HyperCoreLAB/Free4Talk-PRO-2027 ↗</a>
+          </article>
+
+          <article class="lg-card pad-card">
+            <span class="award-badge blue">Kernel &amp; Device Trees</span>
+            <h3>Xiaomi Daisy Kernel &amp; HyperOS Trees</h3>
+            <p>Custom Linux 4.9 kernel tree and HyperOS 3 / HyperOS 5 porting trees for Xiaomi Mi A2 Lite.</p>
+            <div style="display:flex;gap:14px;flex-wrap:wrap;">
+              <a href="https://github.com/HyperCoreLAB/android_kernel_xiaomi_daisy" target="_blank" rel="noopener" class="repo-link">Kernel ↗</a>
+              <a href="https://github.com/HyperCoreLAB/HyperOS-3-daisy" target="_blank" rel="noopener" class="repo-link">HyperOS 3 ↗</a>
+              <a href="https://github.com/HyperCoreLAB/hyperos5-daisy-tree-android-18" target="_blank" rel="noopener" class="repo-link">HyperOS 5 ↗</a>
+            </div>
+          </article>
+
+          <article class="lg-card pad-card">
+            <span class="award-badge blue">Web / Audio App</span>
+            <h3>Mic Soundboard Pro</h3>
+            <p>Low-latency interactive soundboard crafted for clean live voice rooms and instant sound cues.</p>
+            <a href="https://github.com/HyperCoreLAB/mic-soundboard-pro" target="_blank" rel="noopener" class="repo-link">github.com/HyperCoreLAB/mic-soundboard-pro ↗</a>
+          </article>
+
+          <article class="lg-card pad-card">
+            <span class="award-badge blue">Android App · Public Fork</span>
+            <h3>Nagram (Telegram Android Client Fork)</h3>
+            <p>Public fork of the open-source third-party Telegram Android client maintained for testing and customization.</p>
+            <a href="https://github.com/HyperCoreLAB/Nagram" target="_blank" rel="noopener" class="repo-link">github.com/HyperCoreLAB/Nagram ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         WINDOW 8: COLLABORATE & DIRECT TELEGRAM CARD
+         ====================================================================== -->
+    <section id="collaborate" class="mac-window section-reveal">
+      <div class="mac-titlebar">
+        <div class="traffic-lights">
+          <button type="button" class="tl-btn tl-red" aria-label="Close">×</button>
+          <button type="button" class="tl-btn tl-yellow" data-min-btn title="Minimize window" aria-label="Minimize">−</button>
+          <button type="button" class="tl-btn tl-green" aria-label="Expand">+</button>
+        </div>
+        <div class="window-title-pill">Messages — Collaborate with HyperCoreLAB</div>
+        <span class="window-meta">Available Now</span>
+      </div>
+
+      <div class="mac-window-body">
+        <div class="split-2" style="align-items:center;">
+          <div>
+            <h2 style="font-size:1.85rem;margin-bottom:12px;">Let’s build safe, reliable software together.</h2>
+            <p style="color:var(--text-secondary);font-size:0.98rem;line-height:1.72;margin-bottom:18px;">
+              Open to collaborating on custom software, websites, apps, Chrome extensions, Android ROM porting, and real-world security &amp; tech testing. Click the Telegram logo to message me directly anytime.
+            </p>
+            <div class="hero-actions">
+              <a href="https://github.com/HyperCoreLAB" target="_blank" rel="noopener" class="btn-mac-primary">GitHub Profile ↗</a>
+              <a href="https://t.me/HyperCoreLab" target="_blank" rel="noopener" class="btn-mac-telegram">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+                <span>Chat on Telegram</span>
+              </a>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:12px;">
+            <!-- CLICKABLE TELEGRAM APP CARD -->
+            <a href="https://t.me/HyperCoreLab" target="_blank" rel="noopener" class="telegram-hero-card">
+              <div style="display:flex;align-items:center;gap:14px;">
+                <div class="tg-app-icon" aria-hidden="true">
+                  <svg width="26" height="26" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+                </div>
+                <div>
+                  <div style="font-size:0.75rem;color:#BAE6FD;font-weight:600;">DIRECT TELEGRAM</div>
+                  <strong style="font-size:1.08rem;">@HyperCoreLab</strong>
+                  <div style="font-size:0.8rem;color:var(--text-secondary);">Tap to open Telegram immediately</div>
+                </div>
+              </div>
+              <span style="font-size:1.2rem;font-weight:700;color:#E0F2FE;">↗</span>
+            </a>
+
+            <div class="lg-card" style="padding:15px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;">
+              <div>
+                <div style="font-size:0.74rem;color:var(--text-muted);">GITHUB</div>
+                <strong style="font-size:0.95rem;">github.com/HyperCoreLAB</strong>
+              </div>
+              <button type="button" class="btn-mac-glass copy-btn" data-copy="https://github.com/HyperCoreLAB" style="padding:7px 13px;font-size:0.78rem;">Copy</button>
             </div>
           </div>
         </div>
@@ -2289,124 +1511,162 @@
     </section>
   </main>
 
-  <footer>
-    <span>© 2026 <strong>HyperCoreLAB</strong> — Crafted with layered optical glass, clean code, and real-world engineering.</span>
-    <span class="font-mono">github.com/HyperCoreLAB · @HyperCoreLab</span>
-  </footer>
+  <!-- ========================================================================
+       AUTHENTIC MACOS 27 LIQUID GLASS DOCK (FISH-EYE MAGNIFICATION + TELEGRAM)
+       ======================================================================== -->
+  <nav class="mac-dock-wrap" aria-label="macOS Dock">
+    <div class="mac-dock" id="macDock">
+      <a href="#overview" class="dock-item" style="background:linear-gradient(180deg,#4CC3FF,#007AFF);" aria-label="Finder — Overview">
+        <span class="dock-tooltip">Finder · Overview</span>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 3v18M8 9v1.5M16 9v1.5M8 15c1.2 1.2 2.5 1.8 4 1.8s2.8-.6 4-1.8"/></svg>
+        <span class="dock-dot"></span>
+      </a>
+
+      <a href="#about" class="dock-item dock-hide-xs" style="background:linear-gradient(180deg,#FFD60A,#FF9F0A);" aria-label="Notes — About">
+        <span class="dock-tooltip">Notes · About Me</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1F2937" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 11h16M4 16h11"/></svg>
+      </a>
+
+      <a href="#craft" class="dock-item" style="background:linear-gradient(180deg,#38BDF8,#2563EB);" aria-label="Safari — What I Build">
+        <span class="dock-tooltip">Safari · What I Build</span>
+        <svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="9"/><polygon points="15.5,8.5 13.5,13.5 8.5,15.5 10.5,10.5" fill="#fff"/></svg>
+      </a>
+
+      <a href="#security" class="dock-item" style="background:linear-gradient(180deg,#34D399,#059669);" aria-label="Security — Cybersecurity Awards">
+        <span class="dock-tooltip">Cybersecurity Honors</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3z"/><path d="m9.2 12.2 2 2 3.8-4"/></svg>
+      </a>
+
+      <a href="#systems" class="dock-item" style="background:linear-gradient(180deg,#A78BFA,#6366F1);" aria-label="Launchpad — 66+ OS Lab">
+        <span class="dock-tooltip">Launchpad · 66+ OS</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><rect x="3" y="3" width="5" height="5" rx="1.2"/><rect x="9.5" y="3" width="5" height="5" rx="1.2"/><rect x="16" y="3" width="5" height="5" rx="1.2"/><rect x="3" y="9.5" width="5" height="5" rx="1.2"/><rect x="9.5" y="9.5" width="5" height="5" rx="1.2"/><rect x="16" y="9.5" width="5" height="5" rx="1.2"/><rect x="3" y="16" width="5" height="5" rx="1.2"/><rect x="9.5" y="16" width="5" height="5" rx="1.2"/><rect x="16" y="16" width="5" height="5" rx="1.2"/></svg>
+      </a>
+
+      <a href="#languages" class="dock-item" style="background:linear-gradient(180deg,#3B82F6,#1D4ED8);" aria-label="Xcode — Languages">
+        <span class="dock-tooltip">Xcode · 28+ Languages</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+      </a>
+
+      <a href="#projects" class="dock-item" style="background:linear-gradient(180deg,#334155,#0F172A);" aria-label="GitHub Projects">
+        <span class="dock-tooltip">GitHub · Public Repos</span>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="#fff"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+      </a>
+
+      <div class="dock-divider" aria-hidden="true"></div>
+
+      <!-- OFFICIAL CLICKABLE TELEGRAM DOCK APP ICON -->
+      <a href="https://t.me/HyperCoreLab" target="_blank" rel="noopener" class="dock-item" style="background:linear-gradient(180deg,#37B7F4,#1E96C8);" aria-label="Open Telegram @HyperCoreLab">
+        <span class="dock-tooltip">Telegram · @HyperCoreLab ↗</span>
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M9.78 18.65l.28-4.23 7.68-6.92c.34-.31-.07-.46-.52-.19L7.74 13.3 3.64 12c-.88-.25-.89-.86.2-1.3l15.97-6.16c.73-.33 1.43.18 1.15 1.3l-2.72 12.81c-.19.91-.74 1.13-1.5.71L12.6 16.3l-1.99 1.93c-.23.23-.42.42-.83.42z"/></svg>
+        <span class="dock-dot" style="background:#30D158;"></span>
+      </a>
+    </div>
+  </nav>
 
   <script>
-    /* ==========================================================================
-       1. LIVE OPTICAL CAUSTIC REFRACTION BACKGROUND (SMOOTH 60FPS CANVAS)
-       ========================================================================== */
-    (function initOpticalCanvas() {
-      const canvas = document.getElementById('optical-canvas');
-      if (!canvas) return;
-      const ctx = canvas.getContext('2d');
-      let w = (canvas.width = window.innerWidth);
-      let h = (canvas.height = window.innerHeight);
+    const reducedMotionMQ = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const coarsePointerMQ = window.matchMedia('(pointer: coarse)');
 
-      const pointer = { x: w * 0.5, y: h * 0.35, tx: w * 0.5, ty: h * 0.35 };
-      window.addEventListener('pointermove', (e) => {
-        pointer.tx = e.clientX;
-        pointer.ty = e.clientY;
-      }, { passive: true });
-
-      window.addEventListener('resize', () => {
-        w = canvas.width = window.innerWidth;
-        h = canvas.height = window.innerHeight;
+    /* 1. LIVE MACOS MENU BAR CLOCK */
+    function updateMacClock() {
+      const el = document.getElementById('macClock');
+      if (!el) return;
+      const now = new Date();
+      el.textContent = now.toLocaleString(undefined, {
+        weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit'
       });
+    }
+    updateMacClock();
+    setInterval(updateMacClock, 30000);
 
-      const lights = [
-        { rx: 0.22, ry: 0.24, r: 420, color: 'rgba(16, 185, 129, 0.14)', vx: 0.00032, vy: 0.00024, p: 0.4 },
-        { rx: 0.78, ry: 0.28, r: 460, color: 'rgba(59, 130, 246, 0.14)', vx: 0.00027, vy: 0.00031, p: 2.1 },
-        { rx: 0.52, ry: 0.72, r: 430, color: 'rgba(245, 158, 11, 0.09)', vx: 0.00021, vy: 0.00026, p: 4.3 },
-        { rx: 0.18, ry: 0.80, r: 390, color: 'rgba(6, 182, 212, 0.11)', vx: 0.00029, vy: 0.00019, p: 1.5 },
-        { rx: 0.84, ry: 0.78, r: 380, color: 'rgba(244, 63, 94, 0.085)', vx: 0.00025, vy: 0.00028, p: 5.2 }
-      ];
-
-      function render(t) {
-        pointer.x += (pointer.tx - pointer.x) * 0.04;
-        pointer.y += (pointer.ty - pointer.y) * 0.04;
-
-        ctx.clearRect(0, 0, w, h);
-
-        // Deep architectural studio gradient base
-        const bgGrad = ctx.createLinearGradient(0, 0, 0, h);
-        bgGrad.addColorStop(0, '#070A12');
-        bgGrad.addColorStop(0.5, '#090E19');
-        bgGrad.addColorStop(1, '#06080E');
-        ctx.fillStyle = bgGrad;
-        ctx.fillRect(0, 0, w, h);
-
-        // Layered refractive light pools
-        for (const l of lights) {
-          const cx = w * l.rx + Math.sin(t * l.vx + l.p) * 110 + (pointer.x - w * 0.5) * 0.04;
-          const cy = h * l.ry + Math.cos(t * l.vy + l.p) * 90 + (pointer.y - h * 0.5) * 0.04;
-          const grad = ctx.createRadialGradient(cx, cy, 0, cx, cy, l.r);
-          grad.addColorStop(0, l.color);
-          grad.addColorStop(1, 'rgba(6, 9, 15, 0)');
-          ctx.fillStyle = grad;
-          ctx.beginPath();
-          ctx.arc(cx, cy, l.r, 0, Math.PI * 2);
-          ctx.fill();
-        }
-
-        // Subtle pointer-following optical glass highlight
-        const pGrad = ctx.createRadialGradient(pointer.x, pointer.y, 0, pointer.x, pointer.y, 260);
-        pGrad.addColorStop(0, 'rgba(255, 255, 255, 0.045)');
-        pGrad.addColorStop(1, 'rgba(255, 255, 255, 0)');
-        ctx.fillStyle = pGrad;
-        ctx.beginPath();
-        ctx.arc(pointer.x, pointer.y, 260, 0, Math.PI * 2);
-        ctx.fill();
-
-        requestAnimationFrame(render);
-      }
-
-      requestAnimationFrame(render);
-    })();
-
-    /* ==========================================================================
-       2. POINTER-TRACKED SPECULAR GLASS SHEEN ON EVERY GLASS-STACK CARD
-       ========================================================================== */
-    document.querySelectorAll('.glass-stack').forEach((card) => {
-      card.addEventListener('pointermove', (e) => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty('--mx', `${e.clientX - rect.left}px`);
-        card.style.setProperty('--my', `${e.clientY - rect.top}px`);
-      }, { passive: true });
+    /* 2. TRAFFIC LIGHT WINDOW MINIMIZE TOGGLE */
+    document.querySelectorAll('[data-min-btn]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const win = btn.closest('.mac-window');
+        if (win) win.classList.toggle('minimized');
+      });
     });
 
-    /* ==========================================================================
-       3. SCROLL PROGRESS BAR & INTERSECTION REVEAL
-       ========================================================================== */
-    const scrollFill = document.getElementById('scrollFill');
-    window.addEventListener('scroll', () => {
-      const max = document.documentElement.scrollHeight - window.innerHeight;
-      const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
-      scrollFill.style.width = `${pct}%`;
-    }, { passive: true });
+    /* 3. AUTHENTIC MACOS DOCK FISH-EYE MAGNIFICATION + BOUNCE */
+    const dock = document.getElementById('macDock');
+    const dockItems = dock ? Array.from(dock.querySelectorAll('.dock-item')) : [];
 
-    const revealObserver = new IntersectionObserver((entries) => {
+    if (dock && !coarsePointerMQ.matches && !reducedMotionMQ.matches) {
+      dock.addEventListener('pointermove', (e) => {
+        dockItems.forEach((item) => {
+          const rect = item.getBoundingClientRect();
+          const centerX = rect.left + rect.width / 2;
+          const dist = Math.abs(e.clientX - centerX);
+          const maxDist = 135;
+          const factor = Math.max(0, 1 - dist / maxDist);
+          const scale = 1 + factor * factor * 0.48;
+          const lift = factor * factor * 12;
+          item.style.transform = `translateY(-${lift.toFixed(1)}px) scale(${scale.toFixed(3)})`;
+          item.style.margin = `0 ${(factor * 6).toFixed(1)}px`;
+        });
+      }, { passive: true });
+
+      dock.addEventListener('pointerleave', () => {
+        dockItems.forEach((item) => {
+          item.style.transform = '';
+          item.style.margin = '';
+        });
+      });
+    }
+
+    dockItems.forEach((item) => {
+      item.addEventListener('click', () => {
+        if (reducedMotionMQ.matches) return;
+        item.classList.remove('bouncing');
+        void item.offsetWidth;
+        item.classList.add('bouncing');
+      });
+    });
+
+    /* 4. POINTER-TRACKED LIQUID GLASS SPECULAR SHEEN (DESKTOP ONLY) */
+    if (!coarsePointerMQ.matches && !reducedMotionMQ.matches) {
+      document.querySelectorAll('.mac-window').forEach((win) => {
+        win.addEventListener('pointermove', (e) => {
+          const rect = win.getBoundingClientRect();
+          win.style.setProperty('--mx', `${e.clientX - rect.left}px`);
+          win.style.setProperty('--my', `${e.clientY - rect.top}px`);
+        }, { passive: true });
+      });
+    }
+
+    /* 5. SPOTLIGHT SHORTCUT (⌘K OR MENU BAR SEARCH ICON) */
+    function focusSpotlight() {
+      const systems = document.getElementById('systems');
+      const input = document.getElementById('osSearch');
+      if (systems) systems.scrollIntoView({ behavior: reducedMotionMQ.matches ? 'auto' : 'smooth' });
+      if (input) setTimeout(() => input.focus(), 320);
+    }
+    const spotBtn = document.getElementById('spotlightTrigger');
+    if (spotBtn) spotBtn.addEventListener('click', focusSpotlight);
+    window.addEventListener('keydown', (e) => {
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        focusSpotlight();
+      }
+    });
+
+    /* 6. INTERSECTION REVEAL */
+    const revObs = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add('in-view');
-          revealObserver.unobserve(entry.target);
+          revObs.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.08 });
+    }, { threshold: 0.06 });
+    document.querySelectorAll('.section-reveal').forEach((el) => revObs.observe(el));
 
-    document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
-
-    /* ==========================================================================
-       4. 66 OPERATING SYSTEMS DATASET WITH OFFICIAL LOGOS (SIMPLE ICONS + FALLBACK)
-       ========================================================================== */
+    /* 7. 66 OPERATING SYSTEMS (77/77 VERIFIED SIMPLE ICONS + 7 INLINE SVGS = 0 BROKEN) */
     const OS_LIST = [
-      // Mobile & Custom Android ROMs (24)
       { name: 'Android', cat: 'mobile', label: 'Mobile OS', slug: 'android', color: '3DDC84' },
       { name: 'GrapheneOS', cat: 'mobile', label: 'Hardened Privacy OS', slug: 'grapheneos', color: 'E2E8F0' },
       { name: 'LineageOS', cat: 'mobile', label: 'Open Custom ROM', slug: 'lineageos', color: '167C80' },
-      { name: 'One UI', cat: 'mobile', label: 'Samsung Android', slug: 'samsung', color: '1428A0' },
+      { name: 'One UI', cat: 'mobile', label: 'Samsung Android', slug: 'samsung', color: '60A5FA' },
       { name: 'OxygenOS', cat: 'mobile', label: 'OnePlus Android', slug: 'oneplus', color: 'F5010C' },
       { name: 'HarmonyOS', cat: 'mobile', label: 'Huawei Ecosystem', slug: 'huawei', color: 'CF0A2C' },
       { name: 'PixelOS', cat: 'mobile', label: 'Google Pixel ROM', slug: 'google', color: '4285F4' },
@@ -2418,17 +1678,16 @@
       { name: 'Evolution X', cat: 'mobile', label: 'Pixel Custom ROM', slug: 'android', color: '60A5FA' },
       { name: 'Paranoid Android', cat: 'mobile', label: 'AOSPA Custom ROM', slug: 'android', color: 'A78BFA' },
       { name: 'ColorOS', cat: 'mobile', label: 'OPPO Android', slug: 'oppo', color: '1BA784' },
-      { name: 'Nothing OS', cat: 'mobile', label: 'Minimal Android', slug: 'nothing', color: 'F8FAFC' },
+      { name: 'Nothing OS', cat: 'mobile', label: 'Minimal Android', svg: 'nothing', color: 'F8FAFC' },
       { name: 'Funtouch OS', cat: 'mobile', label: 'vivo Android', slug: 'vivo', color: '415FFF' },
       { name: 'OriginOS', cat: 'mobile', label: 'vivo Next-Gen OS', slug: 'vivo', color: '38BDF8' },
       { name: 'MagicOS', cat: 'mobile', label: 'HONOR Android', slug: 'honor', color: '00A4FF' },
       { name: 'iOS', cat: 'mobile', label: 'Apple Mobile', slug: 'ios', color: 'E2E8F0' },
       { name: 'iPadOS', cat: 'mobile', label: 'Apple Tablet', slug: 'apple', color: 'CBD5E1' },
       { name: 'Ubuntu Touch', cat: 'mobile', label: 'Mobile Linux', slug: 'ubuntu', color: 'E95420' },
-      { name: 'postmarketOS', cat: 'mobile', label: 'Alpine Mobile Linux', slug: 'postmarketos', color: '009900' },
+      { name: 'postmarketOS', cat: 'mobile', label: 'Alpine Mobile Linux', svg: 'postmarketos', color: '00B84D' },
       { name: 'Sailfish OS', cat: 'mobile', label: 'Independent Mobile', slug: 'sailfishos', color: '38BDF8' },
 
-      // Linux Distributions (24)
       { name: 'Linux', cat: 'linux', label: 'Kernel & Core OS', slug: 'linux', color: 'FCC624' },
       { name: 'Ubuntu', cat: 'linux', label: 'Debian-Based Linux', slug: 'ubuntu', color: 'E95420' },
       { name: 'Debian', cat: 'linux', label: 'Universal Linux', slug: 'debian', color: 'A81D33' },
@@ -2440,99 +1699,110 @@
       { name: 'Pop!_OS', cat: 'linux', label: 'Developer Linux', slug: 'popos', color: '48B9C7' },
       { name: 'Manjaro', cat: 'linux', label: 'Arch-Based Desktop', slug: 'manjaro', color: '35BF5C' },
       { name: 'openSUSE', cat: 'linux', label: 'Enterprise & Tumbleweed', slug: 'opensuse', color: '73BA25' },
-      { name: 'Gentoo', cat: 'linux', label: 'Source-Compiled Linux', slug: 'gentoo', color: '54487A' },
+      { name: 'Gentoo', cat: 'linux', label: 'Source-Compiled Linux', slug: 'gentoo', color: 'A78BFA' },
       { name: 'NixOS', cat: 'linux', label: 'Declarative Linux', slug: 'nixos', color: '5277C3' },
-      { name: 'Alpine Linux', cat: 'linux', label: 'Lightweight Security', slug: 'alpinelinux', color: '0D597F' },
+      { name: 'Alpine Linux', cat: 'linux', label: 'Lightweight Security', slug: 'alpinelinux', color: '38BDF8' },
       { name: 'EndeavourOS', cat: 'linux', label: 'Terminal-Centric Arch', slug: 'endeavouros', color: '7F7FFF' },
       { name: 'Garuda Linux', cat: 'linux', label: 'Performance Arch', slug: 'garudalinux', color: 'F43F5E' },
       { name: 'Zorin OS', cat: 'linux', label: 'Polished Desktop', slug: 'zorin', color: '15A6F0' },
       { name: 'elementary OS', cat: 'linux', label: 'Design-First Linux', slug: 'elementary', color: '64BAFF' },
-      { name: 'Tails OS', cat: 'linux', label: 'Amnesic Privacy OS', slug: 'tails', color: '56347C' },
+      { name: 'Tails OS', cat: 'linux', label: 'Amnesic Privacy OS', slug: 'tails', color: 'A855F7' },
       { name: 'Qubes OS', cat: 'linux', label: 'Compartmentalized Sec', slug: 'qubesos', color: '3874D8' },
       { name: 'Rocky Linux', cat: 'linux', label: 'Enterprise Server', slug: 'rockylinux', color: '10B981' },
-      { name: 'AlmaLinux', cat: 'linux', label: 'RHEL-Compatible', slug: 'almalinux', color: '0F4266' },
+      { name: 'AlmaLinux', cat: 'linux', label: 'RHEL-Compatible', slug: 'almalinux', color: '38BDF8' },
       { name: 'Void Linux', cat: 'linux', label: 'Independent runit', slug: 'voidlinux', color: '478061' },
       { name: 'Slackware', cat: 'linux', label: 'Classic Unix-Like', slug: 'slackware', color: '60A5FA' },
 
-      // Desktop, BSD & Specialty Operating Systems (18)
-      { name: 'Windows 11', cat: 'desktop', label: 'Microsoft Desktop', slug: 'windows', color: '0078D4' },
-      { name: 'Windows 10', cat: 'desktop', label: 'Microsoft Desktop', slug: 'windows', color: '38BDF8' },
+      { name: 'Windows 11', cat: 'desktop', label: 'Microsoft Desktop', svg: 'win11', color: '00A4EF' },
+      { name: 'Windows 10', cat: 'desktop', label: 'Microsoft Desktop', svg: 'win10', color: '38BDF8' },
       { name: 'macOS', cat: 'desktop', label: 'Apple Desktop', slug: 'macos', color: 'F8FAFC' },
       { name: 'ChromeOS', cat: 'desktop', label: 'Google Cloud OS', slug: 'googlechrome', color: '4285F4' },
       { name: 'SteamOS', cat: 'desktop', label: 'Valve Gaming Linux', slug: 'steam', color: '66C0F4' },
       { name: 'FreeBSD', cat: 'desktop', label: 'Unix Server & Net', slug: 'freebsd', color: 'AB2B28' },
       { name: 'OpenBSD', cat: 'desktop', label: 'Hardened Security BSD', slug: 'openbsd', color: 'F2CA30' },
       { name: 'NetBSD', cat: 'desktop', label: 'Portable Unix', slug: 'netbsd', color: 'FF6600' },
-      { name: 'Haiku OS', cat: 'desktop', label: 'BeOS Inspired', slug: 'haiku', color: 'F59E0B' },
-      { name: 'Oracle Solaris', cat: 'desktop', label: 'Enterprise Unix', slug: 'oracle', color: 'F80000' },
+      { name: 'Haiku OS', cat: 'desktop', label: 'BeOS Inspired', svg: 'haiku', color: 'F59E0B' },
+      { name: 'Oracle Solaris', cat: 'desktop', label: 'Enterprise Unix', svg: 'solaris', color: 'F80000' },
       { name: 'ReactOS', cat: 'desktop', label: 'Open NT-Compatible', slug: 'reactos', color: '0088CC' },
       { name: 'Wear OS', cat: 'desktop', label: 'Smartwatch OS', slug: 'wearos', color: '4285F4' },
-      { name: 'watchOS', cat: 'desktop', label: 'Apple Wearable', slug: 'apple', color: '94A3B8' },
+      { name: 'watchOS', cat: 'desktop', label: 'Apple Wearable', slug: 'apple', color: 'CBD5E1' },
       { name: 'Android TV', cat: 'desktop', label: 'Living Room OS', slug: 'android', color: '3DDC84' },
-      { name: 'Tizen OS', cat: 'desktop', label: 'Smart TV & IoT', slug: 'tizen', color: '38BDF8' },
-      { name: 'KaiOS', cat: 'desktop', label: 'Lightweight Feature OS', slug: 'kaios', color: '6F02B5' },
+      { name: 'Tizen OS', cat: 'desktop', label: 'Smart TV & IoT', svg: 'tizen', color: '38BDF8' },
+      { name: 'KaiOS', cat: 'desktop', label: 'Lightweight Feature OS', slug: 'kaios', color: 'A855F7' },
       { name: 'TrueNAS', cat: 'desktop', label: 'ZFS Storage OS', slug: 'truenas', color: '0095D5' },
-      { name: 'Raspberry Pi OS', cat: 'desktop', label: 'ARM SBC Linux', slug: 'raspberrypi', color: 'A22846' }
+      { name: 'Raspberry Pi OS', cat: 'desktop', label: 'ARM SBC Linux', slug: 'raspberrypi', color: 'E11D48' }
     ];
+
+    const INLINE_SVGS = {
+      win11: (c) => `<svg width="20" height="20" viewBox="0 0 24 24" fill="#${c}" aria-hidden="true"><rect x="2" y="2" width="9" height="9" rx="1.2"/><rect x="13" y="2" width="9" height="9" rx="1.2"/><rect x="2" y="13" width="9" height="9" rx="1.2"/><rect x="13" y="13" width="9" height="9" rx="1.2"/></svg>`,
+      win10: (c) => `<svg width="20" height="20" viewBox="0 0 24 24" fill="#${c}" aria-hidden="true"><path d="M2 4.6 10.8 3.4v8H2v-6.8zm9.8-1.4L22 1.8v9.6H11.8V3.2zM2 12.6h8.8v8L2 19.4v-6.8zm9.8 0H22v9.6l-10.2-1.4v-8.2z"/></svg>`,
+      nothing: (c) => `<svg width="20" height="20" viewBox="0 0 24 24" fill="#${c}" aria-hidden="true"><circle cx="12" cy="4" r="2"/><circle cx="18" cy="6.5" r="2"/><circle cx="20" cy="12" r="2"/><circle cx="18" cy="17.5" r="2"/><circle cx="12" cy="20" r="2"/><circle cx="6" cy="17.5" r="2"/><circle cx="4" cy="12" r="2"/><circle cx="6" cy="6.5" r="2"/></svg>`,
+      postmarketos: (c) => `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#${c}" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><polygon points="12,3 21,19 3,19"/><circle cx="12" cy="14" r="2.2" fill="#${c}"/></svg>`,
+      haiku: (c) => `<svg width="20" height="20" viewBox="0 0 24 24" fill="#${c}" aria-hidden="true"><path d="M19 4C11 4 5 9 5 17c0 1.4.3 2.5.7 3.3 1-.3 2.1-.6 3.3-.6 8 0 11-6.5 11-15.7zm-9.8 11.8c1.6-2.4 4-4.7 6.8-6.4-2.1 2.2-4.1 4.5-5.4 7.3l-1.4-.9z"/></svg>`,
+      solaris: (c) => `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#${c}" stroke-width="2.1" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="#${c}"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3m-2.9-7.1-2.1 2.1M7 17l-2.1 2.1m0-14.2L7 7m10 10 2.1 2.1"/></svg>`,
+      tizen: (c) => `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#${c}" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M4.6 7.8l14.8 8.4M19.4 7.8 4.6 16.2"/></svg>`
+    };
 
     const osGrid = document.getElementById('osGrid');
     const osRibbonTrack = document.getElementById('osRibbonTrack');
-    const countAllEl = document.getElementById('countAll');
-    if (countAllEl) countAllEl.textContent = String(OS_LIST.length);
+    document.getElementById('countAll').textContent = String(OS_LIST.length);
 
-    function createLogoImg(slug, color, name) {
+    function createLogoBox(os) {
       const wrap = document.createElement('div');
       wrap.className = 'os-logo-box';
+      if (os.svg && INLINE_SVGS[os.svg]) {
+        wrap.innerHTML = INLINE_SVGS[os.svg](os.color);
+        return wrap;
+      }
       const img = document.createElement('img');
-      img.src = `https://cdn.simpleicons.org/${slug}/${color}`;
-      img.alt = `${name} official logo`;
+      img.src = `https://cdn.simpleicons.org/${os.slug}/${os.color}`;
+      img.alt = `${os.name} logo`;
       img.loading = 'lazy';
-      img.onerror = () => {
-        wrap.innerHTML = `<span class="os-logo-fallback" style="background:#${color}33;border:1px solid #${color}88;color:#${color};">${name.slice(0, 2).toUpperCase()}</span>`;
-      };
+      img.decoding = 'async';
       wrap.appendChild(img);
       return wrap;
     }
 
-    // Populate Infinite Ribbon with top 18 flagship OSes (duplicated for seamless loop)
     const ribbonItems = OS_LIST.slice(0, 18);
     [...ribbonItems, ...ribbonItems].forEach((os) => {
       const chip = document.createElement('div');
       chip.className = 'ribbon-chip';
-      const img = document.createElement('img');
-      img.src = `https://cdn.simpleicons.org/${os.slug}/${os.color}`;
-      img.alt = os.name;
-      img.loading = 'lazy';
-      img.onerror = () => { img.style.display = 'none'; };
+      if (os.svg && INLINE_SVGS[os.svg]) {
+        const s = document.createElement('span');
+        s.style.display = 'inline-flex';
+        s.innerHTML = INLINE_SVGS[os.svg](os.color);
+        chip.appendChild(s);
+      } else {
+        const img = document.createElement('img');
+        img.src = `https://cdn.simpleicons.org/${os.slug}/${os.color}`;
+        img.alt = os.name;
+        img.loading = 'lazy';
+        img.decoding = 'async';
+        chip.appendChild(img);
+      }
       const txt = document.createElement('span');
       txt.textContent = os.name;
-      chip.append(img, txt);
+      chip.appendChild(txt);
       osRibbonTrack.appendChild(chip);
     });
 
-    let activeFilter = 'all';
-    let searchQuery = '';
-
+    let activeFilter = 'all', searchQuery = '';
     function renderOSGrid() {
       osGrid.innerHTML = '';
       const q = searchQuery.trim().toLowerCase();
-      const filtered = OS_LIST.filter((os) => {
-        const matchesCat = activeFilter === 'all' || os.cat === activeFilter;
-        const matchesSearch = !q || os.name.toLowerCase().includes(q) || os.label.toLowerCase().includes(q);
-        return matchesCat && matchesSearch;
-      });
-
+      const filtered = OS_LIST.filter((os) =>
+        (activeFilter === 'all' || os.cat === activeFilter) &&
+        (!q || os.name.toLowerCase().includes(q) || os.label.toLowerCase().includes(q))
+      );
       if (!filtered.length) {
-        osGrid.innerHTML = `<div class="glass-layer-2" style="grid-column:1/-1;padding:28px;text-align:center;color:var(--text-secondary);">No operating system matched "<strong>${searchQuery}</strong>". Try another keyword like GrapheneOS, Arch, or HarmonyOS.</div>`;
+        osGrid.innerHTML = `<div class="lg-card" style="grid-column:1/-1;padding:24px;text-align:center;color:var(--text-secondary);">No OS matched "<strong>${searchQuery}</strong>".</div>`;
         return;
       }
-
       const frag = document.createDocumentFragment();
       filtered.forEach((os) => {
         const card = document.createElement('div');
         card.className = 'os-card';
-        card.appendChild(createLogoImg(os.slug, os.color, os.name));
-
+        card.appendChild(createLogoBox(os));
         const meta = document.createElement('div');
         meta.className = 'os-meta';
         meta.innerHTML = `<div class="os-name">${os.name}</div><div class="os-cat">${os.label}</div>`;
@@ -2542,9 +1812,9 @@
       osGrid.appendChild(frag);
     }
 
-    document.querySelectorAll('.filter-btn').forEach((btn) => {
+    document.querySelectorAll('.seg-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('.filter-btn').forEach((b) => b.classList.remove('active'));
+        document.querySelectorAll('.seg-btn').forEach((b) => b.classList.remove('active'));
         btn.classList.add('active');
         activeFilter = btn.dataset.filter;
         renderOSGrid();
@@ -2555,12 +1825,9 @@
       searchQuery = e.target.value;
       renderOSGrid();
     });
-
     renderOSGrid();
 
-    /* ==========================================================================
-       5. FULL CORE & PRODUCTION LANGUAGES LEARNED CLOUD
-       ========================================================================== */
+    /* 8. FULL CORE & PRODUCTION LANGUAGES */
     const CORE_LANGS = [
       { name: 'TypeScript', slug: 'typescript', color: '3178C6' },
       { name: 'JavaScript', slug: 'javascript', color: 'F7DF1E' },
@@ -2576,7 +1843,7 @@
       { name: 'PHP', slug: 'php', color: '777BB4' },
       { name: 'Ruby', slug: 'ruby', color: 'CC342D' },
       { name: 'HTML5', slug: 'html5', color: 'E34F26' },
-      { name: 'CSS3', slug: 'css3', color: '1572B6' },
+      { name: 'CSS3', slug: 'css', color: '1572B6' },
       { name: 'Bash / Shell', slug: 'gnubash', color: '4EAA25' },
       { name: 'SQL / PostgreSQL', slug: 'postgresql', color: '4169E1' },
       { name: 'Smali / Dalvik', slug: 'android', color: '3DDC84' }
@@ -2590,26 +1857,23 @@
       img.src = `https://cdn.simpleicons.org/${lang.slug}/${lang.color}`;
       img.alt = lang.name;
       img.loading = 'lazy';
-      img.onerror = () => { img.style.display = 'none'; };
+      img.decoding = 'async';
       const label = document.createElement('span');
       label.textContent = lang.name;
       chip.append(img, label);
       langCloud.appendChild(chip);
     });
 
-    /* ==========================================================================
-       6. ONE-CLICK COPY CONTACT BUTTONS
-       ========================================================================== */
+    /* 9. COPY BUTTONS */
     document.querySelectorAll('.copy-btn').forEach((btn) => {
       btn.addEventListener('click', async () => {
-        const text = btn.dataset.copy;
         try {
-          await navigator.clipboard.writeText(text);
+          await navigator.clipboard.writeText(btn.dataset.copy);
           const prev = btn.textContent;
           btn.textContent = 'Copied ✓';
-          setTimeout(() => { btn.textContent = prev; }, 1600);
+          setTimeout(() => { btn.textContent = prev; }, 1500);
         } catch {
-          btn.textContent = text;
+          btn.textContent = btn.dataset.copy;
         }
       });
     });
